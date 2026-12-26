@@ -1,0 +1,81 @@
+main[data-view=games]{
+ --edge:clamp(18px,5.4vw,112px);position:relative;isolation:isolate;min-height:100dvh;display:block;color:white;
+ background:linear-gradient(90deg,#03192873,transparent 65%),linear-gradient(#04223c52,transparent 20% 65%,#00142680),url('/game/journey-vista.png') 61% center/cover no-repeat #164958
+}
+main[data-view=games] .workspace{background:none;display:flex;flex-direction:column;min-height:100dvh;margin:0;width:100%;color:white}
+main[data-view=games] .topbar{background:transparent;border:none;padding:0 var(--edge);justify-content:flex-end;height:76px;position:relative;z-index:3}
+main[data-view=games] .topbar>div:first-child,main[data-view=games] .sidebar>:not(nav),main[data-view=games] .sidebar .nav.active,main[data-view=games] .sidebar .nav[href*="tab=admin"],main[data-view=games] .top-right .avatar{display:none}
+main[data-view=games] .sidebar{display:block;position:absolute;z-index:5;inset:17px auto auto var(--edge);background:none;padding:0;border:none;width:auto;height:auto;overflow:visible}
+main[data-view=games] .sidebar nav,main[data-view=games] .topbar-admin-group,main[data-view=games] .top-right{display:flex;align-items:center;gap:10px;margin:0}
+main[data-view=games] .sidebar .nav:not(.active):not([href*="tab=admin"]),main[data-view=games] .topbar :is(.admin-entry,.fullscreen-toggle,.signin,.account-name){
+ display:flex;align-items:center;justify-content:center;gap:7px;background:#05273bcc;color:#fff;border:1px solid #ffffff52;border-radius:24px;min-height:42px;padding:0 16px;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 2px 5px #061f3a25
+}
+main[data-view=games] .sidebar .nav .nav-label{display:inline;font-size:14px;color:white}
+main[data-view=games] .topbar .account-cloud{display:none}
+main[data-view=games] .game-content{flex:1;display:flex;align-items:center;min-height:0}
+main[data-view=games] .session-error{position:relative;z-index:4}
+main[data-view=games] .workspace>footer{background:none;border:none;color:#fff9;letter-spacing:.09em;font-size:12px;padding:10px var(--edge) 16px}
+.journey-title{width:100%;padding:20px var(--edge);position:relative;isolation:isolate}
+.journey-word{width:max-content;display:grid;gap:0;margin:0 0 clamp(34px,6vh,76px) 8px;transform:skew(-10deg) rotate(-4deg);font:1000 clamp(76px,min(9vw,13vh),152px)/.82 'Arial Black',Arial,sans-serif;letter-spacing:-.065em;filter:drop-shadow(0 7px 0 #0e2b45) drop-shadow(0 10px 13px #02162750)}
+.journey-word span{color:#ffdb51;-webkit-text-stroke:.085em #102f4c;paint-order:stroke fill;text-shadow:0 .04em #ed9933;display:block}
+.journey-word span+span{font-size:.72em;color:#fff9dd;text-shadow:0 .05em #72c8d2}
+.journey-title .mode-cards{display:grid;grid-template-columns:1fr;gap:16px;width:clamp(420px,38vw,615px);margin:0}
+.journey-title .mode-cards>button{--edge-color:#57e7c2;--shade:#0c4b52;display:grid;position:relative;grid-template-columns:44px 1fr;column-gap:16px;text-align:left;align-content:center;justify-items:start;border:2px solid #ddffefcf;border-left:8px solid var(--edge-color);border-radius:10px 38px 10px 10px;margin:0;padding:12px 0 12px 19px;height:clamp(106px,14vh,147px);background:linear-gradient(105deg,#0c263f 0%,var(--shade) 67%,#448d90 130%);box-shadow:0 5px #052235,0 10px 25px #01132159;overflow:hidden;transition:translate .19s ease,border-color .19s ease}
+.journey-title .mode-cards>button:nth-child(2){--edge-color:#ffdc70;--shade:#553955;background:linear-gradient(105deg,#17263f,var(--shade) 68%,#aa6454 130%);border-color:#ffeeb7;border-left-color:var(--edge-color)}
+.journey-title .mode-cards>button:before{content:"";position:absolute;inset:0 0 0 48%;background:repeating-linear-gradient(118deg,transparent 0 16px,#ffffff0a 16px 27px);pointer-events:none}
+.journey-title .mode-cards>button:is(:hover,:focus-visible){translate:9px 0;outline:3px solid var(--edge-color);outline-offset:3px}
+.journey-title .mode-cards>button:active{translate:4px 3px}
+.journey-title .mode-icon{grid-area:1/1/4;align-self:center;color:var(--edge-color);margin:0;width:100%;height:auto}
+.journey-title .mode-icon svg{width:100%;height:auto}
+.journey-title .mode-art{position:absolute;inset:0 1% 0 auto;width:43%;display:flex;align-items:center;justify-content:center}
+.journey-title .mode-art img{width:58%;height:98%;object-fit:contain;filter:drop-shadow(0 6px 3px #00102166);margin:0}
+.journey-title .mode-art img+img{margin-left:-18%;transform:none}
+.journey-title .mode-cards small{font:800 12px/1.1 Arial,sans-serif;letter-spacing:.14em;color:var(--edge-color)}
+.journey-title .mode-cards h3{font-size:clamp(23px,2.1vw,34px);line-height:1.25;color:white;letter-spacing:-.04em;margin:4px 0}
+.journey-title .mode-cards p{margin:0;min-height:0;color:#e4eff3;font-size:14px;line-height:1.4}
+.journey-note{font-size:14px;color:white;font-weight:600;text-shadow:0 1px 5px #001020;margin:22px 0 0}
+.summer-air{position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
+.summer-air i{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff6a9;box-shadow:0 0 8px #ffdb63;animation:drift-pollen 8s ease-in-out infinite}
+@keyframes drift-pollen{0%{transform:translate(-5vw,9vh);opacity:0}36%{opacity:.9}100%{transform:translate(7vw,-11vh);opacity:0}}
+@keyframes launch-journey{from{opacity:0;translate:-24px 0}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:no-preference){
+ .journey-word{animation:launch-journey .38s ease-out both}
+ .journey-title .mode-cards>button{animation:launch-journey .36s .08s ease-out backwards}
+ .journey-title .mode-cards>button+button{animation-delay:.15s}
+}
+@media(prefers-reduced-motion:reduce){.summer-air{display:none}.journey-title .mode-cards>button{transition:none}}
+@media(max-width:940px){
+ main[data-view=games] .sidebar .nav .nav-label,main[data-view=games] .topbar .admin-entry span,main[data-view=games] .topbar .fullscreen-toggle span{display:none}
+ main[data-view=games] .sidebar .nav:not(.active):not([href*="tab=admin"]),main[data-view=games] .topbar :is(.admin-entry,.fullscreen-toggle){width:42px;padding:0}
+ main[data-view=games] .topbar :is(.account-name,.signin){padding:0 10px;max-width:100px}
+}
+@media(max-width:680px) and (orientation:portrait){
+ main[data-view=games]{--edge:16px;background-position:72% center}
+ main[data-view=games] .sidebar{top:max(12px,env(safe-area-inset-top))}
+ main[data-view=games] .topbar{height:66px;padding-top:env(safe-area-inset-top)}
+ main[data-view=games] .sidebar nav,main[data-view=games] .topbar-admin-group,main[data-view=games] .top-right{gap:5px}
+ main[data-view=games] .topbar .status-dot,main[data-view=games] .workspace>footer,main[data-view=games] .topbar .admin-entry{display:none}
+ main[data-view=games] .sidebar .nav[href*="tab=admin"]{display:flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;background:#05273bcc;border:1px solid #ffffff52;border-radius:50%;color:white}
+ main[data-view=games] .topbar .account-name{max-width:76px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ main[data-view=games] .game-content{align-items:stretch}
+ .journey-title{display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,6vh,60px) 16px max(24px,env(safe-area-inset-bottom))}
+ .journey-title .mode-cards{margin-top:auto;width:100%;gap:13px}
+ .journey-word{font-size:clamp(53px,16vw,86px);margin:0 auto 25px}
+ .journey-title .mode-cards>button{height:clamp(90px,12.8vh,116px);grid-template-columns:0 1fr;column-gap:0;padding:9px 0 9px 14px;border-left-width:6px}
+ .journey-title .mode-cards h3{font-size:clamp(19px,5.6vw,26px)}
+ .journey-title .mode-cards small{font-size:11px}
+ .journey-title .mode-cards p{font-size:12px}
+ .journey-title .mode-art{width:42%}
+ .journey-title .mode-cards>button:is(:hover,:focus-visible){translate:0}
+ .journey-note{text-align:center;font-size:13px}
+}
+@media(max-height:560px) and (orientation:landscape){
+ main[data-view=games] .topbar{height:52px}main[data-view=games] .sidebar{top:5px}
+ main[data-view=games] .workspace>footer,.journey-title .mode-icon,.journey-title .mode-cards p{display:none}
+ .journey-title{padding:12px var(--edge);display:grid;grid-template-columns:40% 55%;gap:14px 5%;align-items:center}
+ .journey-title .mode-cards{width:100%;gap:11px}
+ .journey-title .mode-cards>button{height:clamp(76px,21vh,98px);grid-template-columns:1fr;padding-left:10px}
+ .journey-title .mode-cards h3{font-size:clamp(16px,2.5vw,23px)}
+ .journey-word{font-size:7vw;margin:0}
+ .journey-note{grid-column:1/-1;margin:0;font-size:13px}
+}

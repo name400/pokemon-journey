@@ -3,7 +3,7 @@
 .cloud-adventure-view .adv-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.cloud-adventure-view .adv-heading h2{display:flex;align-items:center;gap:8px;font-size:clamp(20px,2vw,27px);margin:5px 0 0;font-weight:800}.cloud-adventure-view .adv-heading .kicker{color:var(--adv-muted);letter-spacing:.1em;font-size:11px}.cloud-adventure-view .adv-wallet{display:flex;gap:10px;flex-wrap:wrap}.cloud-adventure-view .adv-wallet>span{display:flex;align-items:center;gap:6px;background:var(--adv-paper);padding:7px 12px;border:1px solid var(--adv-line);border-radius:9px;font-weight:800;font-variant-numeric:tabular-nums}.cloud-adventure-view .adv-wallet small{color:var(--adv-muted);font-size:12px;font-weight:500}.cloud-adventure-view .adv-ball-count i,.cloud-adventure-view .adv-loading-ball{width:17px;height:17px;border:2px solid var(--adv-ink);border-radius:50%;background:linear-gradient(#d9574e 44%,#29433a 44%,#29433a 56%,#fffef4 56%);display:inline-block}
 .cloud-adventure-view .adv-route-bar{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--adv-line);border-radius:10px;background:var(--adv-paper);padding:4px 14px;gap:12px;margin-bottom:18px}.cloud-adventure-view .adv-route-bar p{margin:8px 0;font-size:13px;display:flex;align-items:center;gap:8px}.cloud-adventure-view .adv-dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:#58a075;flex-shrink:0}.cloud-adventure-view .adv-route-bar>button{display:flex;align-items:center;gap:8px;background:none;border:0;white-space:nowrap;font-size:12px;color:var(--adv-ink)}.cloud-adventure-view .adv-mini-badges{display:flex;gap:4px}.cloud-adventure-view .adv-mini-badges i{width:10px;height:12px;background:#d9dfd4;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.cloud-adventure-view .adv-mini-badges i.earned{background:#c89839}
 .cloud-adventure-view .adv-game-layout{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:20px;align-items:start}.cloud-adventure-view .adv-field-section{min-width:0}.cloud-adventure-view .adv-field-top,.cloud-adventure-view .adv-field-bottom{display:flex;align-items:center;justify-content:space-between;background:#eaf0e6;border:1px solid #a6bca5;font-size:11px;gap:8px;color:#3e5948;padding:8px 12px}.cloud-adventure-view .adv-field-top{border-radius:12px 12px 0 0;border-bottom:0}.cloud-adventure-view .adv-field-top span:first-child{font-weight:700}.cloud-adventure-view .adv-field-bottom{border-radius:0 0 12px 12px;border-top:0}.cloud-adventure-view .adv-field-bottom a{color:inherit;text-decoration:underline}.cloud-adventure-view .adv-field-wrap{position:relative;background:#8db67b;overflow:hidden}.cloud-adventure-view .adv-field{width:100%;height:auto;aspect-ratio:23/17;display:block;image-rendering:pixelated;touch-action:manipulation;cursor:crosshair;outline-offset:-4px!important}.cloud-adventure-view .adv-field-hint{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-size:11px;white-space:nowrap;border:1px solid #ffffff55;border-radius:5px;padding:3px 9px;background:#243c35c9;color:#fff;pointer-events:none}.cloud-adventure-view .adv-asset-error{position:absolute;top:6px;left:6px;background:#fff6e6;padding:4px;color:#7c3b21;font-size:12px}
-.cloud-adventure-view .adv-console{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;margin-top:14px;padding:12px 14px;border:2px solid #9eafa1;border-radius:10px;background:var(--adv-paper);box-shadow:inset 0 0 0 3px #edf0e5}.cloud-adventure-view .adv-message{min-width:0}.cloud-adventure-view .adv-message b{font-size:12px;color:var(--adv-green)}.cloud-adventure-view .adv-message p{font-size:14px;margin:5px 0 8px;line-height:1.65}.cloud-adventure-view .adv-message small{display:block;font-size:11px;color:var(--adv-muted)}.cloud-adventure-view .adv-inputs{display:flex;gap:12px;align-items:center}.cloud-adventure-view .adv-dpad{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,44px);gap:3px;touch-action:none}.cloud-adventure-view .adv-dpad button{padding:0;border:1px solid #9ead9e;border-radius:6px;background:#e5ece1;color:var(--adv-ink);display:grid;place-items:center;box-shadow:0 2px 0 #aabbac}.cloud-adventure-view .adv-dir-up{grid-column:2}.cloud-adventure-view .adv-dir-left{grid-column:1;grid-row:2}.cloud-adventure-view .adv-dir-down{grid-column:2;grid-row:2}.cloud-adventure-view .adv-dir-right{grid-column:3;grid-row:2}.cloud-adventure-view .adv-talk{border:1px solid #b77746!important;background:#cc654f!important;color:#fff!important;border-radius:50%!important;width:62px;height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;box-shadow:0 3px 0 #934a3a;padding:0!important}.cloud-adventure-view .adv-talk b{font-size:11px}.cloud-adventure-view .adv-talk kbd{display:none}
+.cloud-adventure-view .adv-console{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;margin-top:14px;padding:12px 14px;border:2px solid #9eafa1;border-radius:10px;background:var(--adv-paper);box-shadow:inset 0 0 0 3px #edf0e5}.cloud-adventure-view .adv-message{min-width:0}.cloud-adventure-view .adv-message b{font-size:12px;color:var(--adv-green)}.cloud-adventure-view .adv-message p{font-size:14px;margin:5px 0 8px;line-height:1.65}.cloud-adventure-view .adv-message small{display:block;font-size:11px;color:var(--adv-muted)}.cloud-adventure-view .adv-inputs{display:flex;gap:12px;align-items:center}.cloud-adventure-view .adv-dpad{display:grid;grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px);gap:0;touch-action:none}.cloud-adventure-view .adv-dpad::before{content:"";grid-column:2;grid-row:2;background:#e5ece1;border:1px solid #9ead9e;pointer-events:none}.cloud-adventure-view .adv-dpad button{padding:0;border:1px solid #9ead9e;border-radius:6px;background:#e5ece1;color:var(--adv-ink);display:grid;place-items:center;box-shadow:0 2px 0 #aabbac}.cloud-adventure-view .adv-dpad .adv-dir-up{grid-column:2;grid-row:1;border-radius:7px 7px 0 0}.cloud-adventure-view .adv-dpad .adv-dir-left{grid-column:1;grid-row:2;border-radius:7px 0 0 7px}.cloud-adventure-view .adv-dpad .adv-dir-down{grid-column:2;grid-row:3;border-radius:0 0 7px 7px}.cloud-adventure-view .adv-dpad .adv-dir-right{grid-column:3;grid-row:2;border-radius:0 7px 7px 0}.cloud-adventure-view .adv-talk{border:1px solid #b77746!important;background:#cc654f!important;color:#fff!important;border-radius:50%!important;width:62px;height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;box-shadow:0 3px 0 #934a3a;padding:0!important}.cloud-adventure-view .adv-talk b{font-size:11px}.cloud-adventure-view .adv-talk kbd{display:none}
 .cloud-adventure-view .adv-toolbar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}.cloud-adventure-view .adv-toolbar button{display:flex;align-items:center;justify-content:center;gap:7px;background:var(--adv-paper);color:var(--adv-ink);border:1px solid var(--adv-line);border-radius:8px;padding:10px 5px;font-size:12px;font-weight:700}.cloud-adventure-view .adv-toolbar .adv-ready{background:#fff4c4;border-color:#c7a64f}.cloud-adventure-view .adv-landmarks{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.cloud-adventure-view .adv-landmarks button{display:flex;align-items:center;gap:6px;background:transparent;border:0;font-size:11px;color:var(--adv-muted);padding:4px 3px;text-decoration:underline;text-underline-offset:3px}
 .cloud-adventure-view .adv-sidebar{display:grid;gap:14px}.cloud-adventure-view .adv-partner,.cloud-adventure-view .adv-party{background:var(--adv-paper);border:1px solid var(--adv-line);border-radius:12px;padding:16px}.cloud-adventure-view .adv-card-label{display:flex;align-items:center;justify-content:space-between;font-size:11px;gap:8px;color:var(--adv-muted)}.cloud-adventure-view .adv-card-label>span:last-child{border:1px solid var(--adv-line);border-radius:4px;padding:2px 6px;font-size:10px}.cloud-adventure-view .adv-partner-art{height:150px;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at center,#e5edce 0,transparent 70%)}.cloud-adventure-view .adv-partner-art img{width:144px;height:144px;image-rendering:pixelated;z-index:1}.cloud-adventure-view .adv-sprite-shadow{width:64px;height:9px;background:#9da98c44;border-radius:50%;position:absolute;bottom:25px}.cloud-adventure-view .adv-partner-name{display:flex;align-items:center;justify-content:space-between;gap:8px}.cloud-adventure-view .adv-partner-name h3{font-size:18px;margin:0}.cloud-adventure-view .adv-partner-name>b{font-size:13px;color:var(--adv-muted)}.cloud-adventure-view .adv-types{display:flex;align-items:center;gap:5px;margin:8px 0 14px}.cloud-adventure-view .adv-types span{font-size:10px;padding:2px 8px;background:#e5eddf;border-radius:4px}.cloud-adventure-view .adv-types strong{font-size:11px;color:#9c3c66}.cloud-adventure-view .adv-health>div:first-child{display:flex;justify-content:space-between;font-size:11px;margin-bottom:4px}.cloud-adventure-view .adv-health b{color:var(--adv-green);font-size:10px}.cloud-adventure-view .adv-meter{background:#dce3d6;height:7px;border-radius:5px;overflow:hidden}.cloud-adventure-view .adv-meter i{height:100%;width:100%;background:#55a579;display:block;transform-origin:left;transition:transform .3s ease}.cloud-adventure-view .adv-meter i.half{background:#c7a144}.cloud-adventure-view .adv-meter i.low{background:#d36356}.cloud-adventure-view .adv-exp{display:flex;gap:6px;align-items:center;margin-top:10px;font-size:9px;color:var(--adv-muted)}.cloud-adventure-view .adv-exp .adv-meter{flex:1;height:4px}.cloud-adventure-view .adv-exp .adv-meter i{background:#76a8c0}.cloud-adventure-view .adv-evolve-prompt{width:100%;display:flex;align-items:center;gap:5px;background:#fff3bd;color:#6b5124;border:1px solid #cdb576;border-radius:7px;padding:8px;margin-top:12px;font-size:11px}.cloud-adventure-view .adv-party .adv-card-label{margin-bottom:9px}.cloud-adventure-view .adv-card-label button{border:0;background:none;color:var(--adv-green);font-size:12px;padding:3px 5px}.cloud-adventure-view .adv-party>button{display:flex;align-items:center;gap:8px;width:100%;border:1px solid transparent;border-radius:8px;background:transparent;text-align:left;color:var(--adv-ink);padding:3px 6px;min-height:57px}.cloud-adventure-view .adv-party>button.active{background:#edf2e6;border-color:#c4d4bd}.cloud-adventure-view .adv-party img{width:44px;height:44px;image-rendering:pixelated}.cloud-adventure-view .adv-party>button div{flex:1;min-width:0}.cloud-adventure-view .adv-party b{font-size:12px}.cloud-adventure-view .adv-party small{display:block;font-size:10px;color:var(--adv-muted)}.cloud-adventure-view .adv-party .healthy,.cloud-adventure-view .adv-party .fainted{display:block;width:7px;height:7px;border-radius:50%;background:#69a17b}.cloud-adventure-view .adv-party .fainted{background:#bc7771}.cloud-adventure-view .adv-tip{display:flex;gap:9px;padding:0 6px;color:var(--adv-muted);font-size:11px}.cloud-adventure-view .adv-tip svg{flex-shrink:0}.cloud-adventure-view .adv-tip p{margin:0;line-height:1.8}
 .cloud-adventure-view .adv-sheet{position:fixed;inset:0;margin:auto;width:min(740px,calc(100vw - 24px));max-height:calc(100dvh - 32px);border:2px solid #8ea18f;border-radius:14px;background:var(--adv-paper);padding:0;box-shadow:0 18px 80px #152d3540;overscroll-behavior:contain}.cloud-adventure-view .adv-sheet::backdrop{background:#152c39a8}.cloud-adventure-view .adv-sheet>header{position:sticky;top:0;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#edf1e7;padding:12px 18px;border-bottom:1px solid var(--adv-line);z-index:2}.cloud-adventure-view .adv-sheet h2{font-size:18px;margin:0}.cloud-adventure-view .adv-sheet header button{display:grid;place-items:center;width:44px;border:1px solid var(--adv-line);border-radius:8px;background:var(--adv-paper);color:var(--adv-ink)}.cloud-adventure-view .adv-sheet-body{padding:20px}.cloud-adventure-view .adv-sheet button{border:1px solid #aebfb0;border-radius:7px;background:#edf2e7;padding:9px 13px;color:var(--adv-ink);font-size:13px}.cloud-adventure-view .adv-sheet .primary{background:var(--adv-green);border-color:var(--adv-green);color:#fff}.cloud-adventure-view .adv-sheet input,.cloud-adventure-view .adv-sheet select{font:inherit;min-height:44px;border:1px solid #adbbac;border-radius:7px;background:white;color:var(--adv-ink);padding:8px 10px;max-width:100%}.cloud-adventure-view .adv-sheet label{display:grid;gap:6px;font-size:13px;margin:12px 0}.cloud-adventure-view .adv-sheet h3{font-size:16px;margin:20px 0 12px}.cloud-adventure-view .adv-sheet p{line-height:1.7}.cloud-adventure-view .adv-sheet-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}.cloud-adventure-view .adv-dialogue{display:flex;align-items:flex-start;gap:20px;padding:12px 0 20px}.cloud-adventure-view .adv-dialogue svg{flex-shrink:0;color:var(--adv-green);margin-top:10px}.cloud-adventure-view .adv-dialogue p{font-size:17px;line-height:1.9;margin:8px 0}.cloud-adventure-view .adv-search{display:flex!important;align-items:center;gap:10px;border:1px solid var(--adv-line);padding:0 12px;border-radius:7px}.cloud-adventure-view .adv-search input{border:0;flex:1;min-width:0;background:transparent}.cloud-adventure-view .adv-search input:focus{outline-offset:-3px}.cloud-adventure-view .adv-roster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.cloud-adventure-view .adv-roster button{display:flex;flex-direction:column;align-items:center;padding:8px 4px;background:#f9faef;gap:3px}.cloud-adventure-view .adv-roster button[aria-pressed=true]{border-color:var(--adv-green);background:#e7efdd;box-shadow:inset 0 0 0 1px var(--adv-green)}.cloud-adventure-view .adv-roster img{width:80px;height:80px;image-rendering:pixelated}.cloud-adventure-view .adv-roster span,.cloud-adventure-view .adv-roster small{font-size:11px}.cloud-adventure-view .adv-pagination{display:flex;align-items:center;justify-content:center;gap:16px;margin:20px 0 0}.cloud-adventure-view .adv-pagination span{font-size:12px}.cloud-adventure-view .adv-team-save{position:sticky;top:70px;z-index:1;background:#f3f0d8;border:1px solid #bdba90;padding:10px;display:flex;justify-content:space-between;align-items:center;margin:10px 0;border-radius:8px}
@@ -12,7 +12,631 @@
 @keyframes adv-turn{to{transform:rotate(360deg)}}.cloud-adventure-view .adv-spinning .editor-buttons{animation:adv-turn 4s linear infinite}.cloud-adventure-view .adv-flip{transform:rotate(180deg);transition:transform .3s}
 @media(min-width:1440px){.cloud-adventure-view .adv-game-layout{grid-template-columns:minmax(0,1fr) 270px}}
 @media(max-width:1000px){.cloud-adventure-view .adventure-game{padding:16px}.cloud-adventure-view .adv-game-layout{grid-template-columns:minmax(0,1fr) 210px;gap:14px}.cloud-adventure-view .adv-console{grid-template-columns:1fr;padding:12px}.cloud-adventure-view .adv-inputs{justify-content:flex-end}.cloud-adventure-view .adv-toolbar button{flex-direction:column;gap:3px}.cloud-adventure-view .adv-partner,.cloud-adventure-view .adv-party{padding:12px}}
-@media(max-width:740px){.cloud-adventure-view .adventure-game{padding:12px!important}.cloud-adventure-view .adv-game-layout{grid-template-columns:minmax(0,1fr)}.cloud-adventure-view .adv-heading{gap:10px;align-items:flex-start}.cloud-adventure-view .adv-heading h2{font-size:19px}.cloud-adventure-view .adv-wallet{gap:5px;justify-content:flex-end}.cloud-adventure-view .adv-wallet>span{font-size:12px;padding:5px 7px}.cloud-adventure-view .adv-wallet small{font-size:10px}.cloud-adventure-view .adv-route-bar{align-items:flex-start;padding:5px 10px;gap:5px}.cloud-adventure-view .adv-route-bar p{font-size:11px}.cloud-adventure-view .adv-route-bar>button{font-size:11px;gap:4px}.cloud-adventure-view .adv-mini-badges{display:none}.cloud-adventure-view .adv-sidebar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.cloud-adventure-view .adv-tip{grid-column:1/-1}.cloud-adventure-view .adv-partner-art{height:100px}.cloud-adventure-view .adv-partner-art img{height:100px;width:100px}.cloud-adventure-view .adv-sprite-shadow{bottom:15px}.cloud-adventure-view .adv-partner-name{align-items:flex-start}.cloud-adventure-view .adv-partner-name h3{font-size:14px}.cloud-adventure-view .adv-partner-name>b{font-size:11px}.cloud-adventure-view .adv-partner,.cloud-adventure-view .adv-party{padding:10px}.cloud-adventure-view .adv-card-label{font-size:10px}.cloud-adventure-view .adv-party>button{gap:4px;padding:2px;min-height:47px}.cloud-adventure-view .adv-party img{width:34px;height:34px}.cloud-adventure-view .adv-party b{font-size:11px}.cloud-adventure-view .adv-party small{font-size:9px}.cloud-adventure-view .adv-console{grid-template-columns:minmax(0,1fr) auto;gap:8px}.cloud-adventure-view .adv-inputs{gap:8px}.cloud-adventure-view .adv-dpad{grid-template-columns:repeat(3,44px);grid-template-rows:repeat(2,44px)}.cloud-adventure-view .adv-talk{width:52px;height:52px}.cloud-adventure-view .adv-message p{font-size:12px}.cloud-adventure-view .adv-message small{display:none}.cloud-adventure-view .adv-toolbar button{flex-direction:row;font-size:11px}.cloud-adventure-view .adv-sheet{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);padding-bottom:env(safe-area-inset-bottom)}.cloud-adventure-view .adv-sheet-body{padding:14px}.cloud-adventure-view .adv-sheet h2{font-size:16px}.cloud-adventure-view .adv-dialogue p{font-size:15px}.cloud-adventure-view .adv-roster{grid-template-columns:repeat(3,minmax(0,1fr))}.cloud-adventure-view .adv-badge-grid{gap:6px}.cloud-adventure-view .adv-badge-grid b{font-size:10px}.cloud-adventure-view .adv-journey{grid-template-columns:1fr}.cloud-adventure-view .adv-starters{gap:8px}.cloud-adventure-view .adv-starters button{padding:9px 4px}.cloud-adventure-view .adv-starters img{height:90px}.cloud-adventure-view .adv-starters b{font-size:13px}}
+@media(max-width:740px){.cloud-adventure-view .adventure-game{padding:12px!important}.cloud-adventure-view .adv-game-layout{grid-template-columns:minmax(0,1fr)}.cloud-adventure-view .adv-heading{gap:10px;align-items:flex-start}.cloud-adventure-view .adv-heading h2{font-size:19px}.cloud-adventure-view .adv-wallet{gap:5px;justify-content:flex-end}.cloud-adventure-view .adv-wallet>span{font-size:12px;padding:5px 7px}.cloud-adventure-view .adv-wallet small{font-size:10px}.cloud-adventure-view .adv-route-bar{align-items:flex-start;padding:5px 10px;gap:5px}.cloud-adventure-view .adv-route-bar p{font-size:11px}.cloud-adventure-view .adv-route-bar>button{font-size:11px;gap:4px}.cloud-adventure-view .adv-mini-badges{display:none}.cloud-adventure-view .adv-sidebar{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.cloud-adventure-view .adv-tip{grid-column:1/-1}.cloud-adventure-view .adv-partner-art{height:100px}.cloud-adventure-view .adv-partner-art img{height:100px;width:100px}.cloud-adventure-view .adv-sprite-shadow{bottom:15px}.cloud-adventure-view .adv-partner-name{align-items:flex-start}.cloud-adventure-view .adv-partner-name h3{font-size:14px}.cloud-adventure-view .adv-partner-name>b{font-size:11px}.cloud-adventure-view .adv-partner,.cloud-adventure-view .adv-party{padding:10px}.cloud-adventure-view .adv-card-label{font-size:10px}.cloud-adventure-view .adv-party>button{gap:4px;padding:2px;min-height:47px}.cloud-adventure-view .adv-party img{width:34px;height:34px}.cloud-adventure-view .adv-party b{font-size:11px}.cloud-adventure-view .adv-party small{font-size:9px}.cloud-adventure-view .adv-console{grid-template-columns:minmax(0,1fr) auto;gap:8px}.cloud-adventure-view .adv-inputs{gap:8px}.cloud-adventure-view .adv-dpad{grid-template-columns:repeat(3,44px);grid-template-rows:repeat(3,44px)}.cloud-adventure-view .adv-talk{width:52px;height:52px}.cloud-adventure-view .adv-message p{font-size:12px}.cloud-adventure-view .adv-message small{display:none}.cloud-adventure-view .adv-toolbar button{flex-direction:row;font-size:11px}.cloud-adventure-view .adv-sheet{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);padding-bottom:env(safe-area-inset-bottom)}.cloud-adventure-view .adv-sheet-body{padding:14px}.cloud-adventure-view .adv-sheet h2{font-size:16px}.cloud-adventure-view .adv-dialogue p{font-size:15px}.cloud-adventure-view .adv-roster{grid-template-columns:repeat(3,minmax(0,1fr))}.cloud-adventure-view .adv-badge-grid{gap:6px}.cloud-adventure-view .adv-badge-grid b{font-size:10px}.cloud-adventure-view .adv-journey{grid-template-columns:1fr}.cloud-adventure-view .adv-starters{gap:8px}.cloud-adventure-view .adv-starters button{padding:9px 4px}.cloud-adventure-view .adv-starters img{height:90px}.cloud-adventure-view .adv-starters b{font-size:13px}}
 @media(max-width:560px){.cloud-adventure-view .adv-field{aspect-ratio:1/.87}.cloud-adventure-view .adv-console{grid-template-columns:1fr}.cloud-adventure-view .adv-inputs{justify-content:space-between;padding:0 8px}.cloud-adventure-view .adv-message p{margin-bottom:3px}.cloud-adventure-view .adv-heading .kicker{font-size:9px}.cloud-adventure-view .adv-field-bottom{font-size:9px}.cloud-adventure-view .adv-field-top{font-size:10px}.cloud-adventure-view .adv-toolbar button{flex-direction:column;gap:4px}.cloud-adventure-view .adv-products article{padding:10px}.cloud-adventure-view .adv-products button{min-width:90px}.cloud-adventure-view .adv-sheet>header{padding:10px 14px}.cloud-adventure-view .adv-dialogue{gap:10px}.cloud-adventure-view .adv-badge-grid{grid-template-columns:repeat(2,1fr)}}
 @media(prefers-reduced-motion:reduce){.cloud-adventure-view .adventure-game *,.cloud-adventure-view .adv-sheet *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .cloud-adventure-view .adv-story{display:grid;gap:8px}.cloud-adventure-view .adv-story article{border:1px solid var(--adv-line);background:#f4f5e9;padding:12px 15px;border-radius:8px}.cloud-adventure-view .adv-story h4{font-size:14px;margin:0}.cloud-adventure-view .adv-story p{font-size:13px;margin:6px 0}.cloud-adventure-view .adv-story strong{font-size:12px;color:var(--adv-green)}
+
+/* A lower, framed story box keeps the field visible during NPC dialogue. */
+.cloud-adventure-view .adv-story-sheet{inset:auto 0 max(12px,env(safe-area-inset-bottom));width:min(740px,calc(100vw - 24px));max-height:min(70dvh,520px);overflow:auto;border:4px solid #40545b;border-radius:8px;box-shadow:inset 0 0 0 3px #d5e0d7,0 8px 0 #263a43,0 18px 48px #152d3540;background:#fffef5}
+.cloud-adventure-view .adv-story-sheet::backdrop{background:#152c394d}
+.cloud-adventure-view .adv-story-sheet>header{position:static;background:#e4eee5;border-bottom:2px solid #aabeb1;padding:5px 12px}
+.cloud-adventure-view .adv-story-sheet h2{font-size:15px;letter-spacing:.02em}
+.cloud-adventure-view .adv-story-sheet header button{width:40px;min-height:40px;height:40px}
+.cloud-adventure-view .adv-story-sheet .adv-sheet-body{padding:12px 16px 15px}
+.cloud-adventure-view .adv-story-sheet .adv-dialogue{padding:0 0 12px}
+.cloud-adventure-view .adv-story-sheet .adv-dialogue p{font-size:16px;line-height:1.7;margin:0;overflow-wrap:anywhere}
+.cloud-adventure-view .adv-story-sheet .adv-sheet-actions{justify-content:flex-end}
+@media(max-width:560px){.cloud-adventure-view .adv-story-sheet{width:calc(100vw - 16px);bottom:max(8px,env(safe-area-inset-bottom));max-height:75dvh}.cloud-adventure-view .adv-story-sheet .adv-sheet-body{padding:10px 12px 12px}.cloud-adventure-view .adv-story-sheet .adv-dialogue p{font-size:15px}}
+
+.cloud-adventure-view .adv-secondary-actions{display:flex;flex-direction:column;align-items:center;gap:5px}
+.cloud-adventure-view .adv-start-destinations{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cloud-adventure-view .adv-start-destinations button{min-height:44px}
+.cloud-adventure-view .adv-city-access{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;margin:0 0 12px;border:2px solid #557b72;border-radius:8px;background:#f7f4e4;color:#24483f}
+.cloud-adventure-view .adv-city-access p{margin:0;line-height:1.5;font-size:13px}
+.cloud-adventure-view .adv-city-access button{flex:none;min-height:44px;padding:8px 12px}
+@media(max-width:560px){.cloud-adventure-view .adv-city-access{align-items:stretch;flex-direction:column;gap:7px}.cloud-adventure-view .adv-city-access button{width:100%}}
+
+.cloud-adventure-view .adv-roll{min-width:52px;min-height:44px;padding:5px 7px;border:1px solid #9ead9e;border-radius:8px;background:#e5ece1;color:var(--adv-ink);font-size:12px;font-weight:700;box-shadow:0 2px 0 #aabbac}.cloud-adventure-view .adv-roll kbd{font:inherit;font-weight:400}
+
+.cloud-adventure-view .adv-crouch{min-width:52px;min-height:44px;padding:5px 7px;border:1px solid #9ead9e;border-radius:8px;background:#e5ece1;color:var(--adv-ink);font-size:11px;font-weight:700;box-shadow:0 2px 0 #aabbac}.cloud-adventure-view .adv-crouch[aria-pressed="true"]{background:#c7ddc9;border-color:#62826a}.cloud-adventure-view .adv-crouch kbd{font:inherit;font-weight:400}
+
+.cloud-adventure-view .adv-sewer-overview svg{display:block;width:min(100%,460px);height:auto;border:3px solid #526d68;border-radius:5px;image-rendering:pixelated}.cloud-adventure-view .adv-sewer-overview h3{margin:0 0 4px}.cloud-adventure-view .adv-sewer-overview p{margin:6px 0}.cloud-adventure-view .adv-sewer-overview .adv-sewer-legend{font-size:12px;color:#405850}
+
+.adv-player-health { margin: .35rem 0; font-size: .85rem; font-weight: 600; }
+.adv-player-health p { margin: 0 0 .2rem; }
+.adv-player-health-meter { width: min(100%, 230px); height: 8px; overflow: hidden; border-radius: 5px; background: #d9e4dd; }
+.adv-player-health-meter span { display: block; height: 100%; background: #34795b; }
+.adv-player-health[data-low="true"] .adv-player-health-meter span { background: #b22e2e; }
+.adv-player-health .adv-player-health-warning { margin: .25rem 0 0; color: #9c2525; font-weight: 700; }
+
+.cloud-adventure-view .adv-course-clock{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;padding:8px 14px;border:2px solid #557b72;border-radius:8px;background:#f7f4e4;color:#24483f;font-weight:700;flex-wrap:wrap}.cloud-adventure-view .adv-course-clock output{font-size:1.25rem;font-variant-numeric:tabular-nums}.cloud-adventure-view .adv-course-clock span:last-child:not(:first-child){font-size:.85rem}
+
+/* Emma's demonstration stays over the field until the player advances it. */
+.adv-emma-mega { display: grid; grid-template-columns: 100px 1fr; gap: .5rem 1rem; align-items: center; }
+.adv-emma-mega-art { position: relative; width: 100px; height: 100px; grid-row: span 2; }
+.adv-emma-mega-art > div { position: absolute; inset: 0; }
+.adv-emma-mega-art img { width: 100%; height: 100%; object-fit: contain; }
+.adv-emma-transformed { opacity: 0; }
+.adv-emma-mega-art.step-2 .adv-emma-normal { animation: adv-emma-away 1s forwards; }
+.adv-emma-mega-art.step-2 .adv-emma-transformed { animation: adv-emma-appear 1s forwards; }
+.adv-emma-mega-art.step-3 .adv-emma-normal { opacity: 0; }
+.adv-emma-mega-art.step-3 .adv-emma-transformed { opacity: 1; }
+@keyframes adv-emma-away { 0% { opacity: 1; } 45% { opacity: .25; filter: brightness(2); } 100% { opacity: 0; } }
+@keyframes adv-emma-appear { 0%, 40% { opacity: 0; } 65% { opacity: 1; filter: brightness(2); } 100% { opacity: 1; filter: none; } }
+@media (prefers-reduced-motion: reduce) { .adv-emma-mega-art.step-2 .adv-emma-normal { animation: none; opacity: 0; } .adv-emma-mega-art.step-2 .adv-emma-transformed { animation: none; opacity: 1; } }
+
+/* A symbolic L figure and Zygarde stay visible over the rooftop through the conversation. */
+.adv-l-scene { display:grid; grid-template-columns:140px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-l-scene-cast { grid-row:span 2; display:flex; align-items:end; height:96px; }
+.adv-l-scene-cast img { width:80px; height:80px; object-fit:contain; }
+.adv-l-figure { position:relative; width:48px; height:76px; flex:none; }
+.adv-l-figure span { position:absolute; top:0; left:13px; font-weight:bold; color:#394a58; }
+.adv-l-figure i { position:absolute; top:22px; left:15px; width:19px; height:19px; border-radius:50%; background:#d9bca5; }
+.adv-l-figure b { position:absolute; top:41px; left:7px; width:34px; height:31px; border-radius:9px 9px 2px 2px; background:#718392; }
+@media(max-width:420px){.adv-l-scene{grid-template-columns:112px 1fr;gap:.4rem}.adv-l-scene-cast img{width:64px;height:64px}}
+
+/* Keep the rooftop and the named cast visible until the player finishes the scene. */
+.adv-absol-scene { display:grid; grid-template-columns:140px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-absol-cast { grid-row:span 2; display:flex; align-items:center; height:96px; }
+.adv-absol-cast img { width:80px; height:80px; object-fit:contain; }
+.adv-absol-people { display:grid; gap:.35rem; color:#40545b; font-size:.75rem; font-weight:bold; }
+.adv-absol-people span { display:flex; align-items:center; gap:.25rem; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-absol-people span::before { content:""; width:12px; height:16px; flex:none; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+@media(max-width:420px){.adv-absol-scene{grid-template-columns:112px 1fr;gap:.4rem}.adv-absol-cast img{width:62px;height:62px}}
+
+/* The cast remains on screen over the tower route until the final dialogue. */
+.adv-mission37-ending { display:grid; grid-template-columns:160px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-mission37-cast { grid-row:span 2; display:flex; align-items:center; height:96px; }
+.adv-mission37-cast img { width:55px; height:75px; object-fit:contain; }
+.adv-mission37-people { display:grid; gap:.35rem; color:#40545b; font-size:.7rem; font-weight:bold; }
+.adv-mission37-people span { display:flex; align-items:center; gap:.2rem; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-mission37-people span::before { content:""; width:10px; height:15px; flex:none; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+@media(max-width:420px){.adv-mission37-ending{grid-template-columns:130px 1fr;gap:.4rem}.adv-mission37-cast img{width:40px;height:64px}}
+
+/* Keep the plaza and both sides of the Mega Evolution visible until confirmed. */
+.adv-mission36-scene { display:grid; grid-template-columns:150px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-mission36-cast { grid-row:span 2; display:flex; align-items:center; }
+.adv-mission36-people { display:grid; gap:.35rem; color:#40545b; font-size:.7rem; font-weight:bold; }
+.adv-mission36-people span { display:flex; align-items:center; gap:.2rem; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-mission36-people span::before { content:""; width:10px; height:15px; flex:none; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+.adv-mission36-floette { position:relative; width:80px; height:96px; flex:none; }
+.adv-mission36-floette>div { position:absolute; inset:0; }
+.adv-mission36-floette img { width:100%; height:100%; object-fit:contain; }
+.adv-floette-mega { opacity:0; }
+.adv-mission36-floette.step-3 .adv-floette-normal { animation:adv-emma-away 1s forwards; }
+.adv-mission36-floette.step-3 .adv-floette-mega { animation:adv-emma-appear 1s forwards; }
+.adv-mission36-floette.step-4 .adv-floette-normal { opacity:0; }
+.adv-mission36-floette.step-4 .adv-floette-mega { opacity:1; }
+@media(max-width:420px){.adv-mission36-scene{grid-template-columns:125px 1fr;gap:.4rem}.adv-mission36-floette{width:60px;height:80px}}
+@media(prefers-reduced-motion:reduce){.adv-mission36-floette.step-3 .adv-floette-normal{animation:none;opacity:0}.adv-mission36-floette.step-3 .adv-floette-mega{animation:none;opacity:1}}
+
+/* Keep the meeting participants and hotel field visible until acknowledged. */
+.adv-mission10-meeting { display:grid; grid-template-columns:120px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-mission10-cast { grid-row:span 2; display:grid; grid-template-columns:1fr 1fr; gap:.3rem; font-size:.7rem; font-weight:bold; color:#40545b; }
+.adv-mission10-cast span { display:flex; flex-direction:column; align-items:center; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-mission10-cast span::before { content:""; width:14px; height:20px; border-radius:7px 7px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+@media(max-width:420px){.adv-mission10-meeting{grid-template-columns:96px 1fr;gap:.4rem}}
+
+/* AZ, Floette and the listeners stay over the current hotel scene. */
+.adv-mission35-scene { display:grid; grid-template-columns:130px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-mission35-cast { grid-row:span 2; display:flex; align-items:center; height:96px; }
+.adv-mission35-cast img { width:72px; height:80px; object-fit:contain; }
+.adv-mission35-people { display:grid; gap:.35rem; color:#40545b; font-size:.7rem; font-weight:bold; }
+.adv-mission35-people span { display:flex; align-items:center; gap:.2rem; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-mission35-people span::before { content:""; width:10px; height:15px; flex:none; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+@media(max-width:420px){.adv-mission35-scene{grid-template-columns:108px 1fr;gap:.4rem}.adv-mission35-cast img{width:55px;height:70px}}
+
+/* The hotel lobby and the team remain visible through AZ's letter. */
+.adv-mission38-scene { display:grid; grid-template-columns:135px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-mission38-cast { grid-row:span 2; display:flex; align-items:center; height:96px; }
+.adv-mission38-cast img { width:72px; height:80px; object-fit:contain; }
+.adv-mission38-people { display:grid; gap:.25rem; color:#40545b; font-size:.68rem; font-weight:bold; }
+.adv-mission38-people span { display:flex; align-items:center; gap:.2rem; padding:.2rem; border-radius:.3rem; background:#e4eee5; }
+.adv-mission38-people span::before { content:""; width:10px; height:15px; flex:none; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+@media(max-width:420px){.adv-mission38-scene{grid-template-columns:108px 1fr;gap:.4rem}.adv-mission38-cast img{width:52px;height:70px}}
+
+/* L and the laboratory remain visible while the player reads the explanation. */
+.adv-lab-l-scene { display:grid; grid-template-columns:120px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-lab-l-cast { grid-row:span 2; display:flex; align-items:end; height:96px; }
+.adv-lab-files { display:grid; place-content:center; width:58px; height:58px; padding:.2rem; color:#ecfff8; background:#47716b; border:3px solid #294c4b; font-size:.7rem; text-align:center; line-height:1.2; }
+@media(max-width:420px){.adv-lab-l-scene{grid-template-columns:105px 1fr;gap:.4rem}.adv-lab-files{width:48px;height:48px}}
+
+/* The tournament cast and arena remain visible through Zygarde's appearance. */
+.adv-rank-b-scene { display:grid; grid-template-columns:150px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-rank-b-cast { grid-row:span 2; display:flex; align-items:center; }
+.adv-rank-b-people { display:grid; gap:.35rem; color:#40545b; font-size:.7rem; font-weight:bold; }
+.adv-rank-b-people span { display:flex; align-items:center; gap:.2rem; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-rank-b-people span::before { content:""; width:10px; height:15px; flex:none; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+.adv-rank-b-zygarde { position:relative; width:80px; height:96px; flex:none; }
+.adv-rank-b-zygarde>div { position:absolute; inset:0; }
+.adv-rank-b-zygarde img { width:100%; height:100%; object-fit:contain; }
+.adv-rank-b-fifty { opacity:0; }
+.adv-rank-b-zygarde.step-3 .adv-rank-b-ten { animation:adv-emma-away 1s forwards; }
+.adv-rank-b-zygarde.step-3 .adv-rank-b-fifty { animation:adv-emma-appear 1s forwards; }
+@media(max-width:420px){.adv-rank-b-scene{grid-template-columns:125px 1fr;gap:.4rem}.adv-rank-b-zygarde{width:60px;height:80px}}
+@media(prefers-reduced-motion:reduce){.adv-rank-b-zygarde.step-3 .adv-rank-b-ten{animation:none;opacity:0}.adv-rank-b-zygarde.step-3 .adv-rank-b-fifty{animation:none;opacity:1}}
+
+/* The field and cast remain present through Zygarde's Mega Evolution. */
+.adv-grip-scene { display:grid; grid-template-columns:130px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-grip-cast { grid-row:span 2; display:flex; align-items:center; }
+.adv-grip-people { color:#40545b; font-size:.75rem; font-weight:bold; padding:.25rem; border-radius:.3rem; background:#e4eee5; }
+.adv-grip-people span { display:flex; align-items:center; gap:.2rem; }
+.adv-grip-people span::before { content:""; width:10px; height:15px; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+.adv-grip-zygarde { position:relative; width:96px; height:96px; flex:none; }
+.adv-grip-zygarde>div { position:absolute; inset:0; }
+.adv-grip-zygarde img { width:100%; height:100%; object-fit:contain; }
+.adv-grip-mega { opacity:0; }
+.adv-grip-zygarde.step-3 .adv-grip-complete { animation:adv-emma-away 1s forwards; }
+.adv-grip-zygarde.step-3 .adv-grip-mega { animation:adv-emma-appear 1s forwards; }
+@media(max-width:420px){.adv-grip-scene{grid-template-columns:108px 1fr;gap:.4rem}.adv-grip-zygarde{width:74px;height:80px}}
+@media(prefers-reduced-motion:reduce){.adv-grip-zygarde.step-3 .adv-grip-complete{animation:none;opacity:0}.adv-grip-zygarde.step-3 .adv-grip-mega{animation:none;opacity:1}}
+
+/* Keep the cast and field in view through the final cell's return. */
+.adv-zygarde-intro { display:grid; grid-template-columns:130px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-zygarde-intro-cast { grid-row:span 2; display:flex; align-items:center; }
+.adv-zygarde-intro-person { display:flex; align-items:center; gap:.2rem; color:#40545b; font-size:.75rem; font-weight:bold; padding:.3rem; border-radius:.3rem; background:#e4eee5; }
+.adv-zygarde-intro-person::before { content:""; width:10px; height:15px; border-radius:6px 6px 3px 3px; background:linear-gradient(#d9bca5 0 42%,#718392 42%); }
+.adv-zygarde-intro-forms { position:relative; width:96px; height:96px; flex:none; }
+.adv-zygarde-intro-forms>div { position:absolute; inset:0; }
+.adv-zygarde-intro-forms img { width:100%; height:100%; object-fit:contain; }
+.adv-zygarde-intro-complete { opacity:0; }
+.adv-zygarde-intro-cells { display:grid; place-items:center; }
+.adv-zygarde-intro-cells span { width:30px; height:30px; border:3px solid #61bc73; border-radius:50%; background:#c9f5bd; box-shadow:0 0 16px #7bdb88; }
+.adv-zygarde-intro-forms.step-3 .adv-zygarde-intro-cells { animation:adv-emma-away 1s forwards; }
+.adv-zygarde-intro-forms.step-3 .adv-zygarde-intro-complete { animation:adv-emma-appear 1s forwards; }
+@media(max-width:420px){.adv-zygarde-intro{grid-template-columns:108px 1fr;gap:.4rem}.adv-zygarde-intro-forms{width:74px;height:80px}}
+@media(prefers-reduced-motion:reduce){.adv-zygarde-intro-forms.step-3 .adv-zygarde-intro-cells{animation:none;opacity:0}.adv-zygarde-intro-forms.step-3 .adv-zygarde-intro-complete{animation:none;opacity:1}}
+
+/* L and Zygarde remain visible over the hotel approach while the dialogue is read. */
+.adv-pebble-scene { display:grid; grid-template-columns:130px 1fr; gap:.5rem 1rem; align-items:center; }
+.adv-pebble-cast { grid-row:span 2; display:flex; align-items:end; height:96px; }
+.adv-pebble-cast img { width:75px; height:80px; object-fit:contain; }
+@media(max-width:420px){.adv-pebble-scene{grid-template-columns:110px 1fr;gap:.4rem}.adv-pebble-cast img{width:58px;height:70px}}
+/* Show only server-confirmed evolution results; the field remains behind the sheet. */
+.adv-evolution-result{text-align:center;padding:8px;color:inherit}
+.adv-evolution-art{display:flex;align-items:center;justify-content:center;gap:8px;min-height:110px}
+.adv-evolution-art img{width:min(30vw,112px);height:min(30vw,112px);object-fit:contain;image-rendering:pixelated}
+.adv-evolution-art .adv-evolve-before{opacity:.55}
+.adv-evolution-art .adv-evolve-after{animation:adv-evolution-reveal .9s ease-out both}
+.adv-evolution-result p{font-weight:700;line-height:1.4}
+.adv-evolution-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.adv-evolution-actions button{min-height:44px}
+.adv-evolution-result[data-motion-skipped=true] .adv-evolve-after{animation:none}
+@keyframes adv-evolution-reveal{0%{opacity:.15;filter:brightness(3)}55%{opacity:1;filter:brightness(2)}100%{opacity:1;filter:none}}
+@media(prefers-reduced-motion:reduce){.adv-evolution-art .adv-evolve-after{animation:none}}
+/* Keep an active battle above the field without unmounting the field state. */
+html:has(.cloud-adventure-view .adv-battle-layer),body:has(.cloud-adventure-view .adv-battle-layer){overflow:hidden}
+.cloud-adventure-view .adv-battle-layer{position:fixed;inset:0;z-index:100;display:grid;place-items:safe center;overflow:auto;overscroll-behavior:contain;padding:4px;background:#101e24e8}
+/* The approved single battle uses an opaque dark viewport around its stage. */
+.cloud-adventure-view .adv-battle-layer:has(.battle-screen[data-v52-single=true]){background:#0e1725}
+.cloud-adventure-view .adv-battle-layer>.battle-screen{width:min(100%,calc((100dvh - 200px) * 16 / 9));max-width:900px;margin:0}
+@media (orientation:landscape) and (min-width:650px) and (max-height:500px){
+ .cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{width:min(100%,900px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-content:start}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-header{grid-column:1/-1;padding:3px 8px;min-height:40px}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-header h2{font-size:14px;line-height:1.1;margin:0}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-eyebrow{display:none}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer{grid-column:1/-1;padding:2px 8px}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene{grid-column:1;grid-row:3;align-self:start;width:100%;height:auto;aspect-ratio:16/9}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console{grid-column:2;grid-row:3;border:0;padding:3px;display:block;overflow:visible}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration{min-height:44px;padding:3px 6px}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration p{font-size:12px;line-height:1.2;min-height:0}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer{display:flex;align-items:center;justify-content:space-between;gap:3px;margin:2px 0 0;padding:2px 0 0;font-size:10px;line-height:1.1}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer>div{display:flex;gap:2px}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer button{min-height:44px;padding:2px 4px;font-size:10px}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] :is(.bs-v52-commands,.bs-v52-utilities,.bs-move-grid,.bs-ball-panel,.bs-v52-status){position:static;left:auto;top:auto;width:100%;max-width:none;max-height:none;margin:0}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-move-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:900px) and (min-height:680px){
+ .cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{width:min(100%,calc((100dvh - 450px) * 16 / 9));max-width:900px}
+}
+/* Paginated party and item choices remain inside the battle viewport. */
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel{position:fixed;z-index:50;left:50%;top:50%;transform:translate(-50%,-50%);box-sizing:border-box;width:min(500px,calc(100vw - 16px));max-height:calc(100dvh - 16px);margin:0;padding:6px;border:2px solid #a74643;background:#30273c;color:#fff8ed;overflow:visible}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel h3{margin:0 0 4px;font-size:13px;line-height:1.2;color:inherit}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel :is(.bs-party-grid,.bs-compact-grid){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;max-height:none;overflow:visible;padding:0}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel :is(.bs-party-grid,.bs-compact-grid)>button{box-sizing:border-box;min-width:0;min-height:64px;height:64px;margin:0;padding:2px 5px;gap:3px;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-party-grid>button>img{width:33px;height:33px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-party-grid>button>span{min-width:0;overflow:hidden;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel :is(.bs-party-grid,.bs-compact-grid) b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:11px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel :is(.bs-party-grid,.bs-compact-grid) small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-party-grid .bs-health{margin-top:1px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-party-grid .bs-hp-row{font-size:10px;line-height:1}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-party-grid .bs-hp-row small{display:inline}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-party-grid .bs-hp-track{height:5px;margin-top:2px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-grid>button{text-align:left;border:2px solid #839880;background:#fff9e9;color:#142238}
+.cloud-adventure-view .adv-battle-layer .bs-compact-pages{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:4px;margin-top:4px;text-align:center;font-size:11px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel :is(.bs-compact-pages button,.bs-compact-back){min-height:44px;padding:2px 6px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel .bs-compact-back{width:100%;margin-top:4px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel p{margin:4px 0;font-size:12px}
+/* The compact choice is fixed above the battle; prevent the long multi-battle
+   content behind it from extending the popup's scrollable viewport. */
+.cloud-adventure-view .adv-battle-layer:has(.bs-compact-panel)>.battle-screen{max-height:calc(100dvh - 8px);overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-turn-actions{display:grid;gap:4px;margin:0 0 4px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-turn-actions>div{display:flex;align-items:center;gap:4px;min-height:50px;padding:2px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-turn-actions img{width:36px;height:36px;object-fit:contain}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-turn-actions span{flex:1;min-width:0;font-size:11px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-turn-actions small{display:block}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review :is(.bs-turn-actions button,.bs-submit-turn){min-height:44px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-submit-turn{width:100%;margin:0;padding:3px}
+.cloud-adventure-view .adv-battle-layer .bs-compact-panel.bs-turn-review .bs-key-help{margin:2px 0;font-size:10px;line-height:1.2}
+
+/* Keep the approved single-battle HUD in the margins around the sprites.
+   Progressbar ARIA values remain available when the opponent's digits are hidden. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud{width:31.5%;max-width:31.5%;min-width:0;padding:2px 3px;border-width:1px;box-shadow:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud-own{top:80.5%;bottom:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-name{gap:2px;flex-wrap:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-name b{font-size:clamp(7px,2.3cqw,14px);line-height:1.05}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-name>span{font-size:clamp(7px,2cqw,12px);line-height:1.05}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-health{margin-top:1px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-hp-row{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-hp-track{margin-top:1px;height:clamp(5px,1.67cqw,10px);width:34.4%}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud-own .bs-hp-track{width:47.6%;height:clamp(10px,3.34cqw,16px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-party-balls{gap:1px;margin-top:1px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-party-balls>span{width:4px;height:4px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-party-balls>span:after{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-hud .bs-status{position:absolute;right:2px;bottom:1px;margin:0;padding:1px 2px;font-size:clamp(7px,1.8cqw,10px);line-height:1}
+
+/* Single adventure battles use one 16:9 arena; controls remain live overlays. */
+.cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{position:relative;display:block;width:min(calc(100vw - 8px),calc((100dvh - 8px)*16/9),900px);max-width:900px;aspect-ratio:16/9;height:auto;margin:0;border:0;border-radius:0;overflow:hidden;container-type:inline-size}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene{position:absolute;inset:0;display:block;width:100%;height:100%;aspect-ratio:auto;max-height:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;padding:0;margin:0;border:0;background:transparent;box-shadow:none;overflow:visible;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console>*{pointer-events:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-header{position:absolute;z-index:30;left:0;top:0;display:block;min-height:0;padding:0;border:0;background:transparent}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-header>div:first-child,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-header-state>span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-header-state{display:block}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings summary{width:44px;height:44px;min-width:44px;min-height:44px;padding:0;background:#142238cc;color:#fff;border:1px solid #fff8}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings>div{position:absolute;left:0;top:44px;width:min(300px,calc(100vw - 16px));max-height:calc(100dvh - 60px);overflow:auto;display:flex;padding:8px;background:#142238f5;color:#fff;border:1px solid #fff8}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer{position:absolute;z-index:15;top:0;left:90px;max-width:35%;max-height:40px;overflow:hidden;padding:1px 3px;border:0;background:#142238bb;color:white;font-size:9px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer img{width:25px;height:25px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer>div:nth-child(2){display:block;min-width:0}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer b{font-size:10px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer span{font-size:9px;color:inherit}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-trainer .bs-party-balls{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration{position:absolute;left:1%;top:25%;width:46%;min-height:0;max-height:none;overflow:visible;padding:3px 5px;border:2px solid #142238;outline:0;box-shadow:none;border-radius:0;background:#fff9e9eF;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration .bs-console-label,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration .bs-replaying{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration p{min-height:0;font-size:clamp(9px,2.6cqw,15px);line-height:1.2;overflow-wrap:anywhere}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer{position:absolute;left:44px;top:0;display:block;padding:0;margin:0;border:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer>div{display:block}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer button{min-height:44px;max-width:44px;overflow:hidden;padding:2px;font-size:9px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] :is(.bs-v52-commands,.bs-v52-utilities){position:absolute;z-index:12;margin:0;max-width:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-commands{left:var(--v52-command-left);top:var(--v52-command-top);width:var(--v52-command-width);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-utilities{left:var(--v52-utility-left);top:var(--v52-utility-top);width:var(--v52-utility-width);display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button{position:relative;isolation:isolate;min-height:44px;height:44px;padding:0 2px;border:0;background:transparent;color:#fff8ed;font-size:clamp(9px,2.5cqw,14px);line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button:before{content:'';position:absolute;z-index:-1;left:1px;right:1px;top:50%;height:clamp(19px,6.1cqw,36px);transform:translateY(-50%);border:1px solid #a74643;border-radius:2px;background:#30273c}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel{position:absolute;inset:0;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel>*{pointer-events:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] :is(.bs-move-grid,.bs-ball-panel,.bs-v52-status){position:absolute;z-index:12;top:var(--v52-detail-top);max-height:var(--v52-detail-height);margin:0;overflow:visible}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-move-grid{left:max(var(--v52-move-left),132px);width:min(var(--v52-move-width),calc(100% - 132px));display:grid;grid-template-columns:1fr;gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] :is(.bs-ball-panel,.bs-v52-status){left:var(--v52-sheet-left);width:var(--v52-sheet-width)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel .bs-key-help{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel .bs-specials-drawer{position:absolute;left:0;top:44px;z-index:20;width:40%;max-width:40%;max-height:calc(100% - 44px);overflow:auto;margin:0;background:#142238ef;color:white}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-ended=true] .bs-result{position:absolute;z-index:20;left:12%;top:3%;width:76%;max-height:94%;min-height:0;margin:0;padding:5px;overflow:auto;display:flex;gap:4px;font-size:10px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-result-mark{display:none}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-result-copy{min-width:0}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-result h3{font-size:13px;margin:0}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-result p{font-size:10px;line-height:1.2}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-result-party img{width:20px;height:20px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-result .bs-continue{min-height:44px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-classic-backbar{position:absolute;z-index:25;left:44px;top:0;display:flex;gap:0;margin:0;padding:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-classic-backbar button{width:44px;min-width:44px;min-height:44px;padding:1px;font-size:8px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-classic-backbar button svg{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console:has(.bs-classic-backbar) .bs-footer{visibility:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-history{position:absolute;z-index:19;left:10%;top:25%;width:80%;max-height:70%;overflow:auto;padding:5px}
+
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-plus-open{position:absolute;left:0;top:88px;width:40%;min-height:44px;z-index:15;padding:2px;font-size:10px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-plus-dialog p{font-size:10px;line-height:1.2;margin:2px 0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-plus-dialog .bs-compact-grid button{white-space:normal;font-size:10px;line-height:1.2}
+/* The description control is a sibling, not an overlapping part of the move hit target. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap>.bs-move{width:calc(100% - 44px);padding-right:4px}
+
+/* v52 approved.css: keep the larger, non-overlapping hit boxes while painting
+   the reference's compact navy controls and yellow initial command. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button{color:#fff}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button:before{border:0;border-radius:1px;background:#1b2d43}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button:first-child:not(:disabled){color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button:first-child:not(:disabled):before{background:#ffe000}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button:is(:hover,:focus-visible):before{outline:1px solid #fff46b;background:#405573}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button:first-child:not(:disabled):is(:hover,:focus-visible){color:#fff}
+
+.cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{width:min(calc(100vw - 8px),calc((100dvh - 8px)*16/9));max-width:none}
+
+/* The v52 source describes a single battle. This multi-battle adaptation keeps
+   all participants and server commands while using the same 16:9 stage. */
+.cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-multi=true]{position:relative;display:block;width:min(calc(100vw - 8px),calc((100dvh - 8px)*16/9));max-width:none;height:auto;aspect-ratio:16/9;margin:0;border:0;border-radius:0;overflow:hidden;container-type:inline-size}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;aspect-ratio:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-console{position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;padding:0;border:0;background:transparent;box-shadow:none;overflow:visible;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-console>*{pointer-events:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-header{position:absolute;left:0;top:0;z-index:30;display:block;min-height:0;padding:0;border:0;background:transparent}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-header>div:first-child,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-header-state>span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-settings summary{width:44px;height:44px;min-width:44px;min-height:44px;padding:0;background:#142238cc;color:#fff;border:1px solid #fff8}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-settings summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-settings>div{position:absolute;left:0;top:44px;width:min(300px,calc(100vw - 16px));max-height:calc(100dvh - 60px);overflow:auto;display:flex;padding:8px;background:#142238f5;color:#fff;border:1px solid #fff8}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-trainer{position:absolute;z-index:15;top:0;left:44px;max-width:32%;max-height:40px;overflow:hidden;padding:1px 3px;border:0;background:#142238bb;color:white;font-size:9px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-trainer img{width:24px;height:24px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-trainer .bs-party-balls{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene .bs-multi-vitals{position:absolute;z-index:6;display:grid;gap:2px;width:48%;padding:0;border:0;background:transparent}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene .bs-multi-vitals.is-foe{right:1%;top:1%;left:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene .bs-multi-vitals.is-own{left:1%;right:auto;bottom:1%;top:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals[data-three=true]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-hud{position:relative;display:block;width:auto;min-width:0;padding:2px;border:0;border-radius:0;background:#182b42bb;color:white;box-shadow:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-hud[data-commanding=true]{outline:1px solid #ffe000}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-name{min-height:0;margin:0;gap:1px;flex-wrap:nowrap;line-height:1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-name>small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1;color:#fff;font-size:clamp(7px,1.9cqw,12px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-name{gap:2px;flex-wrap:nowrap;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-name b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:white;font-size:clamp(7px,2.2cqw,14px);line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-name>span{font-size:clamp(7px,1.8cqw,11px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-health{margin-top:1px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-hp-row{font-size:clamp(7px,1.7cqw,10px);line-height:1}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-hp-row>b{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-hp-track{height:5px;margin-top:1px;border:1px solid #e0e3d2;border-radius:1px;background:#214a21}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-hp-track>i:not(.warning):not(.danger){background:#28d22b}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-multi-vitals .bs-status{position:static;flex:none;margin:0;padding:0 2px;font-size:8px;line-height:1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-narration{position:absolute;z-index:8;left:1%;top:27%;width:36%;min-height:0;max-height:30%;overflow:auto;padding:2px 4px;border:1px solid #b9cfdf;border-radius:0;background:#182b42;color:#fff;pointer-events:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-narration .bs-console-label,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-narration .bs-replaying{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-narration p{min-height:0;margin:0;font-size:clamp(8px,2.4cqw,14px);line-height:1.2}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-commands,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-utilities{position:absolute;z-index:12;display:grid;gap:2px;margin:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-commands{right:2%;bottom:2%;width:36.67%;grid-template-columns:repeat(2,minmax(0,1fr))}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-utilities{right:40%;bottom:2%;width:17.78%;grid-template-columns:1fr}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] :is(.bs-v52-commands,.bs-v52-utilities) button{position:relative;isolation:isolate;min-width:0;min-height:44px;height:44px;padding:0 2px;border:0;background:transparent;color:#fff;font-size:clamp(8px,2.2cqw,14px);line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] :is(.bs-v52-commands,.bs-v52-utilities) button:before{content:'';position:absolute;z-index:-1;inset:50% 1px auto;height:6.111cqw;transform:translateY(-50%);border-radius:1px;background:#1b2d43}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-utilities button:before{height:4.722cqw}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-commands button:first-child:not(:disabled){color:#182b42}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-commands button:first-child:not(:disabled):before{background:#ffe000}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-steps{position:absolute;z-index:14;top:44px;left:0;width:40%;max-height:35%;margin:0;padding:2px;border:0;border-radius:0;background:#182b42dd;color:white;overflow:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true][data-v52-one-actor=true] .bs-actor-steps{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-heading{gap:2px;margin:0}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-heading>b,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-heading>span{color:white;font-size:9px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-heading>button,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-list>button{min-height:44px;padding:2px;font-size:9px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-list{gap:2px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-list>button>img{width:24px;height:24px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-actor-step-list :is(b,small){font-size:9px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-footer{position:absolute;left:44px;top:0;z-index:25;padding:0;margin:0;border:0}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-footer>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-footer button{min-height:44px;max-width:44px;overflow:hidden;padding:2px;font-size:9px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-classic-backbar{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-compact-panel{max-height:calc(100dvh - 16px);overflow:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-move-panel.bs-compact-panel .bs-move-grid,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-target-panel .bs-target-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-move-panel.bs-compact-panel .bs-move{min-height:60px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-target-panel .bs-target-grid>button{min-height:60px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-move-panel .bs-key-help{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-ball-panel.bs-compact-panel .bs-ball-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;max-height:none;overflow:visible}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-status section{padding:3px;border-bottom:1px solid #b9cfdf}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-status h3,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-status p{margin:0;font-size:11px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-trainer{left:88px;max-width:calc(48% - 88px);display:flex;align-items:center;gap:2px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-trainer>div:nth-child(2){display:block;min-width:0;overflow:hidden}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-trainer :is(b,span){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px;line-height:1.1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-companion-continue{position:absolute;z-index:20;left:88px;top:0;min-height:44px;max-width:36%;padding:2px;font-size:10px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-error{position:absolute;z-index:24;left:2%;top:30%;max-width:45%;padding:3px;background:#701c25;color:#fff}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-result{position:fixed;z-index:55;left:50%;top:50%;transform:translate(-50%,-50%);box-sizing:border-box;width:min(500px,calc(100vw - 16px));max-height:calc(100dvh - 16px);margin:0;padding:8px;overflow:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-result .bs-continue{min-height:44px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-header-state{display:block}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-status .bs-type-symbols{display:inline-flex;gap:2px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-status .bs-type-symbol{display:inline-grid;width:14px;height:14px;place-items:center;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-v52-status .bs-type-symbol img{width:100%;height:100%;object-fit:contain}
+/* Keep three active HUDs clear of the quick-control touch rectangles. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene .bs-multi-vitals.is-own{width:39%}
+
+/* Single adventure v52: source 360 x 202.5 coordinates. Hit rectangles fill
+   the spaces between adjacent painted controls rather than overlapping. */
+.cloud-adventure-view .adv-battle-layer:has(>.battle-screen[data-v52-single=true]){padding:0}
+.cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{width:min(100vw,calc(100dvh * 16 / 9));max-width:none;font-family:Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-commands{left:60.555556%;top:66.666667%;width:37.777778%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-utilities{left:40.277778%;top:78.271605%;width:18.888889%;display:grid;grid-template-columns:1fr;gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button{position:relative;display:block;min-width:0;min-height:0;max-height:none;padding:0;border:0;background:transparent;box-shadow:none;color:#fff;font-weight:400;line-height:1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button{height:7.222222cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities button{height:5.555556cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button:before{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) .bs-v52-label{position:absolute;left:.555556cqw;display:flex;align-items:center;width:17.777778cqw;border-radius:.277778cqw;background:#1b2d43;color:#fff;white-space:nowrap;overflow:hidden;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands .bs-v52-label{top:.555556cqw;height:6.111111cqw;padding:.833333cqw 1.388889cqw;font-size:2.777778cqw;text-align:left}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities .bs-v52-label{top:.416667cqw;height:4.722222cqw;justify-content:center;font-size:2.5cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button:first-child:not(:disabled) .bs-v52-label{background:#ffe000;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button:is(:hover,:focus-visible) .bs-v52-label{outline:1px solid #fff46b;background:#405573;color:white}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-icon{display:inline-block;flex:none;width:4.444444cqw;font-size:3.611111cqw;line-height:1;vertical-align:middle}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud-own{top:78.024691%;bottom:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-level{display:block;flex:0 0 100%;width:100%;margin:0 0 .555556cqw;line-height:1}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-level>span{display:block;width:8.888889cqw;height:2.777778cqw;line-height:2.777778cqw;text-align:center;border-radius:1.666667cqw;background:#243448e6;color:#fff;font-size:2.5cqw;font-weight:400}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-name b{font-size:2.777778cqw;line-height:3.055556cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-name{gap:0 .833333cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-health{margin-top:.555556cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-hp-track{min-height:0;border-width:max(1px,.277778cqw)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud-own .bs-hp-inside{justify-content:flex-end;padding-right:.555556cqw;font:400 2.5cqw/1 Arial,'Noto Sans KR',sans-serif;text-shadow:1px 1px #183144}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud-own .bs-hp-inside[data-long=true]{font-size:1.7cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud-own .bs-party-balls{left:-2.5cqw;top:.555556cqw;gap:.833333cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud-own .bs-party-balls>span{width:1.111111cqw;height:1.111111cqw;border-width:.5px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-scene .bs-hud .bs-name b{line-height:3.333333cqw}
+/* Four source-sized move rows. The independent information control sits to
+   the left; row hit areas stop at the midpoint between adjacent rows. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-move-grid{left:69.444444%;top:44.444444%;width:28.888889%;min-width:0;max-width:none;max-height:none;display:grid;grid-template-columns:1fr;gap:0;overflow:visible}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap{position:relative;width:100%;height:6.944444cqw;min-height:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap>.bs-move{position:relative;isolation:isolate;display:grid;grid-template-columns:3.611111cqw minmax(0,1fr) auto;grid-template-rows:2.777778cqw 2.777778cqw;gap:0;width:100%;height:6.944444cqw;min-height:0;max-height:none;margin:0;padding:.277778cqw 1.111111cqw;border:0;border-radius:0;background:transparent;color:white;font-size:2.5cqw;line-height:2.777778cqw;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap>.bs-move:before{content:'';position:absolute;z-index:-1;left:0;right:0;top:0;height:6.111111cqw;border-radius:.277778cqw;background:#1b2d43}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap:first-child>.bs-move:not(:disabled){background:transparent;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap:first-child>.bs-move:not(:disabled):before{background:#ffe000}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-name{grid-column:2;grid-row:1;min-width:0;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-name b{font-size:2.5cqw;line-height:2.777778cqw;font-weight:400;white-space:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move .bs-type-symbol{grid-column:1;grid-row:1;width:2.777778cqw;height:2.777778cqw;min-width:0;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move .bs-type-symbol img{width:100%;height:100%;object-fit:contain}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-compact-pp{grid-column:3;grid-row:1;font-size:2.5cqw;line-height:2.777778cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-effectiveness{grid-column:1/-1;grid-row:2;font-size:2.5cqw;line-height:2.777778cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-info{left:-44px;right:auto;top:0;bottom:auto;width:44px;min-width:44px;height:6.944444cqw;min-height:0;max-height:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) button:focus-visible{outline:0;outline-offset:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button:first-child:not(:disabled):is(:hover,:focus-visible) .bs-v52-label{background:#ffe000;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move:focus-visible{outline:1px solid #fff46b;outline-offset:-1px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration{border:1px solid #b9cfdf;background:#182b42;color:#fff}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true]:not([data-playing=true]):has(.bs-v52-commands [data-command-primary]:not(:disabled),.bs-move-grid,.bs-ball-panel) .bs-narration:not(:has(.bs-pending-dot)){opacity:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-narration p{color:#fff;font-weight:400}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true][data-playing=true] .bs-narration{z-index:18;left:33.333333%;top:78.518519%;width:64.166667%;min-height:8.333333cqw;max-height:21.481481%;padding:1.944444cqw;font-size:2.777778cqw;line-height:3.888889cqw;overflow:auto;pointer-events:auto}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true][data-playing=true] .bs-narration p{font-size:2.777778cqw;line-height:3.888889cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true][data-playing=true] :is(.bs-v52-commands,.bs-v52-utilities){visibility:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) .bs-v52-label{display:block;font-family:Arial,'Noto Sans KR',sans-serif;font-weight:400;line-height:normal}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-icon{display:inline-block;line-height:normal}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities .bs-v52-label{padding:.555556cqw 1.666667cqw;text-align:center}
+/* Render in the reference's 360 x 202.5 coordinate system, then scale it as
+   one scene. This preserves the reference font rasterization at each size. */
+.cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{position:fixed;left:50%;top:50%;width:360px;height:202.5px;max-width:none;aspect-ratio:auto;transform:translate(-50%,-50%) scale(var(--v52-reference-scale,1));transform-origin:center}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-wrap .bs-move-tooltip{position:fixed;left:2%!important;right:auto!important;top:30%;bottom:auto;width:45%;max-height:45%;transform:none;overflow:auto}
+.cloud-adventure-view .adv-battle-layer>.battle-screen[data-v52-single=true]{left:var(--v52-reference-left,0);top:var(--v52-reference-top,0);transform:scale(var(--v52-reference-scale,1));transform-origin:0 0}
+.cloud-adventure-view .adv-battle-layer>.bs-plus-dialog p{font-size:10px;line-height:1.2;margin:2px 0}
+.cloud-adventure-view .adv-battle-layer>.bs-plus-dialog .bs-compact-grid button{white-space:normal;font-size:10px;line-height:1.2}
+/* Party sheets are portalled outside the scaled scene to retain real touch
+   sizes; repeat the health styles that were scoped to .battle-screen. */
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-health{margin:1px 0 0}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-hp-row{display:flex;justify-content:space-between;gap:4px;font-size:10px;line-height:1}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-hp-row small{font-size:10px}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-hp-track{height:5px;margin-top:2px;border:1px solid #596f60;background:#c6cebc;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-hp-track>i{display:block;width:100%;height:100%;transform-origin:left center;background:#47ac85}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-hp-track>i.warning{background:#e4b74a}.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-hp-track>i.danger{background:#d36b54}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-party-grid>button{display:flex;align-items:center;text-align:left;min-width:0}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-party-grid>button>img{flex:none;object-fit:contain}
+.cloud-adventure-view .adv-battle-layer>.bs-party-panel .bs-party-grid>button>span{flex:1;min-width:0}
+/* Auxiliary controls retain a physical 44px hit target under scene scaling. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings summary{width:var(--v52-touch-size,44px);height:var(--v52-touch-size,44px);min-width:var(--v52-touch-size,44px);min-height:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings>div{top:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-classic-backbar,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-footer{left:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-classic-backbar,.bs-footer) button{width:var(--v52-touch-size,44px);min-width:var(--v52-touch-size,44px);max-width:var(--v52-touch-size,44px);height:var(--v52-touch-size,44px);min-height:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-info{left:calc(-12px - var(--v52-touch-size,44px));width:calc(12px + var(--v52-touch-size,44px));min-width:calc(12px + var(--v52-touch-size,44px))}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-plus-open{top:calc(2 * var(--v52-touch-size,44px));min-height:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel .bs-specials-drawer{top:var(--v52-touch-size,44px);max-height:calc(100% - var(--v52-touch-size,44px))}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel .bs-specials-drawer>summary{min-height:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-panel .bs-specials-drawer>summary{box-sizing:border-box;display:flex;align-items:center;height:var(--v52-touch-size,44px);padding:0 4px}
+/* Reference ball list and confirmation use real inventory and the existing
+   server action; list paging retains access to balls beyond the first three. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-ball-panel[data-step=ball]{left:61.666667%;top:52.839506%;width:36.666667%;max-height:none;padding:0;border:0;background:transparent;overflow:visible}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] h3{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid{display:grid;grid-template-columns:1fr;gap:.833333cqw;max-height:none;overflow:visible}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button{display:flex;align-items:center;gap:1cqw;width:100%;height:6.666667cqw;min-height:0;margin:0;padding:.555556cqw 1.388889cqw;border:0;border-radius:.277778cqw;background:#1b2d43;color:white;font:400 2.777778cqw/1 Arial,'Noto Sans KR',sans-serif;text-align:left}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button :is(img,.ball-icon){width:5.277778cqw;height:5.277778cqw;object-fit:contain}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button span{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button b{font:inherit;color:inherit}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button small{display:none}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button em{margin-left:auto;font:inherit}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-v52-pages{height:4.166667cqw;min-height:0;font-size:2.5cqw;background:#1b2d43}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-v52-pages button{height:4.166667cqw;min-height:0;font-size:3.333333cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-ball-panel[data-step=target]{left:36.388889%;top:40.987654%;width:50%;max-height:58%;display:flex;flex-direction:column;gap:.833333cqw;padding:2.222222cqw;border:1px solid white;background:#f7f7f3;color:#192d45;overflow:auto;font:400 2.777778cqw/4.166667cqw Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] h3{order:0;margin:0 0 1cqw;color:inherit;font:inherit}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] .bs-throw{order:1}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] .bs-ball-reselect{order:2}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] :is(.bs-throw,.bs-ball-reselect){width:100%;min-height:6.111111cqw;height:6.111111cqw;padding:.833333cqw 2.222222cqw;border:0;border-radius:.277778cqw;background:#1b2d43;color:white;font:inherit;text-align:left}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] .bs-throw{background:#ffe000;color:#182b42}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] .bs-throw svg{display:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button .bs-ball-atlas{width:36px;height:36px;flex:none;transform:scale(.52777778);transform-origin:left center;margin-right:-17px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button svg{width:5.277778cqw;height:5.277778cqw;flex:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-info{padding:0;box-sizing:border-box}
+/* Literal v52 dimensions inside the fixed reference-sized stage. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-commands{left:218px;top:135px;width:136px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-utilities{left:145px;top:158.5px;width:68px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands button{height:26px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities button{height:20px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] :is(.bs-v52-commands,.bs-v52-utilities) .bs-v52-label{left:2px;width:64px;border-radius:1px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-commands .bs-v52-label{top:2px;height:22px;padding:3px 5px;font-size:10px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities .bs-v52-label{top:1.5px;height:17px;padding:2px 6px;font-size:9px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-icon{width:16px;font-size:13px}
+/* v52 party: the shaded field, six rows and details use the approved 360px coordinates. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-screen{position:absolute;z-index:45;inset:0;color:white;font:10px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true]:has(.bs-v52-party-screen) .bs-scene .bs-hud{visibility:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-shade{position:absolute;inset:0;background:#1d3049e8}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-screen h3{position:absolute;left:12px;top:7px;margin:0;color:#ffe000;font:400 12px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-list{position:absolute;left:9px;top:27px;width:111px;display:grid;gap:3px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-list button{display:flex;align-items:center;gap:3px;width:111px;height:23px;min-height:0;padding:0 4px;border:0;border-radius:1px;background:#1b2d43;color:white;text-align:left;font:9px Arial,'Noto Sans KR',sans-serif;overflow:hidden}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-list button[aria-pressed=true]{background:#ffe000;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-list button img{width:22px;height:22px;object-fit:contain;flex:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-list button span:first-of-type{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-hp{margin-left:auto;white-space:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-details{position:absolute;left:138px;top:31px;width:210px;font:10px/18px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-details h4{margin:0 0 6px;font-size:12px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-detailrow{margin:4px 0;padding:2px 7px;background:#13243b;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-ability{margin:4px 0;padding:2px 7px;background:#13243b;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-ability > span{display:block;overflow:hidden;white-space:nowrap}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-details[data-dense=true]{line-height:14.4px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-details[data-dense=true] :is(.bs-v52-party-detailrow,.bs-v52-party-ability){margin:2px 0;padding:1px 7px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-confirm{position:absolute;left:131px;top:83px;width:180px;padding:8px;border:1px solid white;background:#f7f7f3;color:#192d45;font:10px/15px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-confirm p{margin:0 0 8px;color:inherit}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-confirm button{display:block;width:100%;height:22px;min-height:0;margin-top:3px;padding:3px 8px;border:0;border-radius:1px;background:#1b2d43;color:white;text-align:left;font:10px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-confirm button:first-of-type{background:#ffe000;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-back{position:absolute;right:7px;bottom:2px;height:11px;min-height:0;padding:0 5px;border:0;border-radius:1px;background:#1b2d43;color:white;font:9px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-party-baton{position:absolute;left:138px;bottom:4px;font-size:9px}
+/* v52 bag: retain the original party / item / description columns. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-items{position:absolute;left:125px;top:50px;width:117px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-items button{display:block;width:100%;height:25px;min-height:0;margin:0 0 4px;padding:2px 5px;border:0;border-radius:1px;background:#1b2d43;color:white;text-align:left;font:9px Arial,'Noto Sans KR',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-items button img{width:20px;height:20px;object-fit:contain;vertical-align:middle}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-items button[aria-pressed=true]{background:#ffe000;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-description{position:absolute;left:250px;top:52px;width:103px;font:9px/15px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-confirm{position:absolute;left:242px;top:128px;width:112px;padding:8px;border:1px solid white;background:#f7f7f3}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-confirm button{display:block;width:100%;height:22px;min-height:0;margin-top:3px;padding:3px 8px;border:0;border-radius:1px;background:#1b2d43;color:white;text-align:left;font:10px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-confirm button:first-child{background:#ffe000;color:#182b42}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-pages{position:absolute;left:125px;top:170px;width:117px;display:flex;align-items:center;justify-content:space-between;font-size:9px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-pages button,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-reselect{min-height:0;border:0;border-radius:1px;background:#1b2d43;color:white;font:9px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-pages button{width:32px;height:19px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-reselect{position:absolute;left:250px;top:170px;width:95px;height:19px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings>div>button{min-height:44px;padding:4px 8px;border:1px solid #b9cfdf;background:#1b2d43;color:#fff}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings>div{max-height:calc(202.5px - var(--v52-touch-size,44px));width:300px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings>div>button{min-height:var(--v52-touch-size,44px)}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-settings{width:var(--v52-touch-size,44px);min-width:0;max-width:var(--v52-touch-size,44px)}
+/* v52 status sheet uses actual battle values over the source's shaded field. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status-shade{position:absolute;z-index:11;inset:0;background:#1d3049e8;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-v52-status{position:absolute;z-index:12;left:29px;top:36px;width:302px;max-width:none;max-height:145px;overflow:auto;padding:10px;border:1px solid #b4c9dc;border-radius:0;background:#1b2d43;color:#fff;font:10px/19px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status .bs-v52-status-title{margin:0;color:#ffe000;font:700 12px/19px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status section{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 4px;margin:0;padding:0;border:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status section h3,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status section p,.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status .bs-v52-status-field{margin:0;padding:0;color:inherit;font:10px/19px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status .bs-type-symbols{display:inline-flex;gap:2px}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status .bs-type-symbol{width:9px;height:9px;min-width:0;overflow:hidden}.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status .bs-type-symbol img{width:100%;height:100%;object-fit:contain}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status{display:block;gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-status section{background:transparent;color:inherit}
+/* v52's escape confirmation; the server remains authoritative for escape. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-run-dialog{position:absolute;z-index:20;left:131px;top:83px;box-sizing:border-box;width:180px;padding:8px;border:1px solid white;background:#f7f7f3;color:#192d45;font:10px/15px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-run-dialog p{margin:0 0 8px;color:inherit;font:inherit}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-run-dialog button{display:block;width:100%;height:22px;min-height:0;margin-top:3px;padding:3px 8px;border:0;border-radius:1px;background:#1b2d43;color:white;text-align:left;font:10px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-run-dialog button:first-of-type{background:#ffe000;color:#182b42}
+/* v52 move effects place the engine-provided multiplier at the row's right edge. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move .bs-effectiveness{display:flex;justify-content:space-between;gap:.555556cqw;padding-left:.277778cqw}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move .bs-effectiveness>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move .bs-effectiveness>span:last-child{flex:none}
+/* Match the original ball's inline icon, name and count; keep real inventory. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button{gap:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button em{margin-left:1em}
+/* Keep the original dialog's 8px text-to-button and 3px button spacing. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target]{gap:3px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] h3{margin:0 0 5px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=target] :is(.bs-throw,.bs-ball-reselect){margin:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-ball-panel[data-step=ball] .bs-ball-grid>button>span:not(.bs-ball-atlas){flex:0 1 auto}
+/* The source keeps party colors visible while an item is selected; interaction remains disabled. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-bag-screen:not([data-step=target]):not([data-locked=true]) .bs-v52-party-list button:disabled{opacity:1;filter:none}
+/* Multi-battle vitals stay above attack effects, as do single-battle HUDs. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene > .bs-multi-vitals{z-index:8}
+/* Compensate for the console scale to approximate the reference 15px glyph. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-v52-utilities .bs-v52-ball-icon{width:16px;height:16px}
+
+/* Leave room for the minimum-height multi-battle HP labels on narrow phones. */
+@container (max-width:381px){
+  .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene{--adventure-own-shift:-7px;--adventure-foe-shift:7px}
+  .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-combatant-own{translate:0 var(--adventure-own-shift)}
+  .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-combatant-foe{translate:0 var(--adventure-foe-shift)}
+}
+
+/* Enlarge the information glyph and its separate horizontal hit area. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-info{display:grid;place-items:center;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-move-info-icon{display:grid;place-items:center;width:min(16px,6cqw);height:min(16px,6cqw);border:1px solid #b9cfdf;border-radius:50%;background:#1b2d43;color:#fff;font:700 min(12px,4.5cqw)/1 Georgia,serif;pointer-events:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-classic-backbar button{display:grid;place-items:center;border:0;background:transparent;box-shadow:none}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-classic-backbar button span{padding:1px;background:#1b2d43;color:#fff;font: min(8px,calc(var(--v52-touch-size,44px) / 5.5))/1 Arial,sans-serif;white-space:nowrap}
+/* The approved status sheet has a small bottom-right back label; keep its larger hit area. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console:has(.bs-v52-status) .bs-classic-backbar{left:auto;right:0;top:auto;bottom:0}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console:has(.bs-v52-status) .bs-classic-backbar button:first-child{position:relative}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console:has(.bs-v52-status) .bs-classic-backbar button:first-child span{position:absolute;right:7px;bottom:2px;height:11px;padding:0 5px;font-size:0;line-height:11px}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console:has(.bs-v52-status) .bs-classic-backbar button:first-child span::after{content:'B 뒤로';font:9px/11px Arial,'Noto Sans KR',sans-serif}
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console:has(.bs-v52-status) .bs-classic-backbar button:nth-child(2){display:none}
+
+/* Keep the first ally's opaque sprite clear of the multi-battle HP panel on medium phones. */
+@container (min-width:381.01px) and (max-width:430px){
+  .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene{--adventure-own-shift:-4px}
+  .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-combatant-own{translate:0 var(--adventure-own-shift)}
+}
+/* Field labels occupy the free top-left area; opposing HP stays visible on the right. */
+.cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-multi=true] .bs-scene > .bs-field{left:2%;right:auto;transform:none;max-width:46%;flex-wrap:wrap}
+.cloud-adventure-view .field-guide{display:grid;gap:10px;padding:12px;background:#e8f3f4;color:#123448;border-radius:14px}
+.field-guide>progress,.field-guide input,.cloud-adventure-view .quest-filter{width:100%;accent-color:#07877a}
+.field-guide input,.cloud-adventure-view .quest-filter{font-size:16px;border:1px solid #7aa8b6;background:white;color:#153249;border-radius:8px;padding:10px}
+.journal-jump,.fg-row,.fg-grid{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}
+.fg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(105px,100%),1fr))}
+.cloud-adventure-view .field-guide button{font-size:14px;background:white;border:1px solid #acc9d1;color:#19384b;margin:0;min-width:0;padding:7px;border-radius:9px}
+.cloud-adventure-view .field-guide button[aria-pressed=true]{background:#123e56;color:white;border-color:#0e6b82;box-shadow:inset 0 -3px #44d6bb}
+.cloud-adventure-view .fg-grid button{display:grid;gap:2px;place-items:center;min-height:108px}
+.fg-grid .fg-sprite{width:58px;height:58px;object-fit:contain;image-rendering:pixelated}
+.fg-grid small{font-size:12px;color:inherit}
+.fg-focus{display:grid;gap:4px;background:white;border-radius:9px;padding:12px}
+.fg-focus div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:6px 14px}
+.fg-focus label{display:grid;align-items:center;grid-template-columns:50px 1fr 32px;gap:6px;font-size:14px}
+.fg-focus progress{width:100%;accent-color:#07877a}
+[id^=journal-]{scroll-margin-top:60px}
+
+/* Field controls */
+.cloud-adventure-view .adv-game-layout .adv-field-top,.cloud-adventure-view .adv-game-layout .adv-field-bottom{color:#f2fbff;background:#163953;border-color:#34576d;font-weight:700}
+.cloud-adventure-view .adv-game-layout .adv-field-top span:first-child{color:#ffe090}
+.cloud-adventure-view .adv-console{background:linear-gradient(120deg,#173b54,#0c263d);border:1px solid #38556b;border-radius:14px;box-shadow:0 4px #0d2235}
+.cloud-adventure-view .adv-console .adv-message b{color:#ffdf82;font-size:14px}
+.cloud-adventure-view .adv-console .adv-message p{color:#f6fbff}
+.cloud-adventure-view .adv-console .adv-message small{color:#b6d5e2}
+.cloud-adventure-view .adv-console .adv-dpad button{background:#2b526c;color:#fff;border:1px solid #7196ac;border-radius:9px;box-shadow:0 3px #061827}
+.cloud-adventure-view .adv-console .adv-dpad button:active{background:#78ead2;color:#0a3544;box-shadow:none}
+.cloud-adventure-view .adv-toolbar button{background:#f8fcfd;border:1px solid #b0c5cd;border-radius:12px;box-shadow:0 3px #adbec2;color:#163753;font-weight:800}
+.cloud-adventure-view .adv-toolbar button svg{color:#147d77}
+.cloud-adventure-view .adv-toolbar button:not(:disabled):is(:hover,:focus-visible){border-color:#168980;background:#dcf7f0}
+.cloud-adventure-view .adv-wallet>span{background:#fff3c7;border:1px solid #e1bc55;color:#614410;border-radius:10px}
+.cloud-adventure-view .adv-objective{background:#15354e;color:#fcf8e8;border-left:5px solid #ffcf5c;line-height:1.6}
+.cloud-adventure-view .journal-jump button{background:#dff3f0;color:#17564c;border:1px solid #8ebbb6;font-weight:700}
+.cloud-adventure-view .adv-meter i:not(.low){background:linear-gradient(90deg,#168675,#51cea3)}
+.cloud-adventure-view .adv-exp .adv-meter i{background:#2595ed}

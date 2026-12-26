@@ -1,0 +1,239 @@
+/* Gameplay surfaces. Keep the battle coordinate system and touch targets intact. */
+main:is([data-mode=rogue],[data-mode=adventure]){
+ --night:#102039;--gold:#ffd667;--aqua:#52e2cb;--ink-deep:#172d47;
+ --enamel:linear-gradient(116deg,#154961,#142943 60%,#212e55);
+ --paper:linear-gradient(128deg,#fffef6,#f3f7fb);
+ --line:#acc6d7;--edge:inset 0 1px #ffffff47,0 3px 0 #061e36,0 7px 15px #06172b30
+}
+main:is([data-mode=rogue],[data-mode=adventure]) .workspace{
+ background:linear-gradient(130deg,#071829b8,#10203891),url(/game/journey-vista.png) center/cover fixed;
+}
+main:is([data-mode=rogue],[data-mode=adventure]) .workspace>.topbar,main[data-mode] .rc-shell .rogue-hud,main[data-mode] .rc-shell :is(.rss-header,.rss-launchbar,.rml-header,.rcr-header,.rwc-header,.rc-gacha-head){
+ background:linear-gradient(105deg,#21688050 0 26%,transparent 26.1%),var(--enamel)!important;border-color:#417587!important;color:white;box-shadow:inset 0 -1px #8cd6dc4a
+}
+main:is([data-mode=rogue],[data-mode=adventure]) .sidebar{background:linear-gradient(165deg,#19465c,#101d35 52%,#101b32);border-color:#40728a}
+main:is([data-mode=rogue],[data-mode=adventure]) .sidebar .nav.active,main[data-mode] .rc-shell .rc-nav button.active{background:linear-gradient(115deg,#ffe48e,#ffc347);color:#15263f;border-color:#fff1b4;box-shadow:var(--edge)}
+main[data-mode] .workspace .rc-shell.rc-shell{border:2px solid #64889e!important;border-radius:16px!important;box-shadow:0 0 0 3px #0a1a30,0 18px 60px #06102477!important}
+main[data-mode] .rc-shell:not(.is-battle):has(.rc-decision) .rc-content{background:radial-gradient(ellipse at 80% 0,#206c8170,transparent 60%),linear-gradient(142deg,#1a3950,#15203c)}
+main[data-mode] .rc-shell :is(.rogue-button-primary,.rss-button-start,.rcr-button-primary,.rwc-continue,.rml-confirm){
+ background:linear-gradient(110deg,#ffe184,#ffba45)!important;border:1px solid #fff2ac!important;color:#162943!important;text-shadow:none;box-shadow:var(--edge)!important;border-radius:9px!important;font-weight:900
+}
+main[data-mode] :is(.rc-shell,.cloud-adventure-view) button:focus-visible{outline:3px solid #ffc54d!important;outline-offset:-3px}
+main[data-mode] :is(.rc-shell,.cloud-adventure-view) button:active:not(:disabled){filter:brightness(.9)}
+/* Lens and ambient layer behind combatants. */
+main[data-mode] .battle-screen .bs-scene .field-air{
+ position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:-1;
+ --sunlight:#ffe8a34a;--mote:#fff7bd;
+ background:radial-gradient(ellipse at 72% 0,var(--sunlight),transparent 54%),linear-gradient(112deg,transparent 32%,#fff9cf16 33%,transparent 46%),radial-gradient(ellipse at 50% 46%,transparent 52%,#09244047 100%)
+}
+main .bs-scene:is([data-biome=volcano],[data-biome=badlands],[data-biome=desert]) .field-air.field-air{--sunlight:#ff9b493d;--mote:#ffc465}
+main .bs-scene:is([data-biome=cave],[data-biome=space],[data-biome=abyss],[data-biome=graveyard],[data-biome=fairy_cave]) .field-air.field-air{--sunlight:#af8bff38;--mote:#e4afff}
+main .bs-scene:is([data-biome=ice_cave],[data-biome=snowy_forest],[data-biome=sea],[data-biome=seabed],[data-biome=shore],[data-biome=lake]) .field-air.field-air{--sunlight:#a0e7ff55;--mote:#c5fbff}
+.field-air i{position:absolute;width:clamp(2px,.37cqw,5px);aspect-ratio:1;border-radius:50%;background:var(--mote);box-shadow:0 0 5px var(--mote);opacity:0}
+@keyframes travelMote{0%{transform:translate(-2cqw,6cqw)}38%{opacity:.78}100%{transform:translate(4cqw,-8cqw);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ .battle-screen:not(.bs-no-motion) .field-air i{animation:travelMote linear infinite}
+ .bs-scene:is([data-biome=snowy_forest],[data-biome=ice_cave]) .field-air i{animation-direction:reverse}
+ .battle-screen[data-presentation-paused=true] .field-air i{animation-play-state:paused}
+}
+main[data-mode] .battle-screen .bs-scene>.bs-hud:before{
+ content:"";position:absolute;pointer-events:none;z-index:-1;inset:-.28cqw -1.15cqw -.55cqw -1.2cqw;
+ background:linear-gradient(103deg,#09182df0,#143855cf 76%,#0c1c3280);border-left:.38cqw solid #6de8ce;border-radius:.8cqw 2.3cqw .8cqw .8cqw;
+ box-shadow:inset 0 1px #ffffff40,0 .4cqw 1cqw #08172944
+}
+main[data-mode] .battle-screen .bs-scene>.bs-hud-foe:before{border-color:#ff8c79}
+main[data-mode] .battle-screen .bs-scene .bs-hp-track,main .rc-shell .rc-mon .rc-hp{background:#071428!important;border-radius:12px!important;box-shadow:0 0 0 1px #ffffff77,inset 0 1px 2px #0009}
+main [data-vital]{--hp-lit:#8dffe0;--hp-base:#0db987}
+main [data-vital=mid]{--hp-lit:#fff391;--hp-base:#ffa22d}
+main [data-vital=low]{--hp-lit:#ff9781;--hp-base:#ed3856}
+main .battle-screen .bs-hp-track[data-vital]>i,main .rc-mon[data-vital] .rc-hp>i{background:linear-gradient(var(--hp-lit),var(--hp-base))!important}
+main .battle-screen[data-v52] .bs-console .bs-v52-commands button{--tag:#ff7965}
+main .battle-screen[data-v52] .bs-v52-commands button:nth-child(2){--tag:#52e8c0}
+main .battle-screen[data-v52] .bs-v52-commands button:nth-child(3){--tag:#ffd264}
+main .battle-screen[data-v52] .bs-v52-commands button:nth-child(4){--tag:#81bfff}
+main[data-mode] .battle-screen[data-v52] .bs-console :is(.bs-v52-commands,.bs-v52-utilities) button{color:white!important;font-weight:800;text-shadow:0 1px 2px #06142d}
+main[data-mode] .battle-screen[data-v52-single] .bs-console :is(.bs-v52-commands,.bs-v52-utilities) button:before,
+main[data-mode] .battle-screen[data-v52-multi] .bs-console .bs-v52-commands button,
+main[data-mode] .battle-screen .bs-move-wrap>.bs-move{
+ background:linear-gradient(115deg,color-mix(in srgb,var(--tag,#83c7ff) 26%,#12233c),#11213af5 74%)!important;
+ box-shadow:inset .45cqw 0 var(--tag,#83c7ff),inset 0 0 0 1px #ffffff50,0 .28cqw .42cqw #06132f66!important;
+ border-radius:.85cqw!important;color:white!important
+}
+main .battle-screen .bs-v52-commands .bs-v52-icon{color:var(--tag);display:inline-flex;align-items:center}
+main .battle-screen .bs-v52-icon svg{display:inline;vertical-align:middle}
+main .bs-move[data-type=fire]{--tag:#ff8753}main .bs-move[data-type=water]{--tag:#57bcff}main .bs-move[data-type=grass]{--tag:#7ce675}main .bs-move[data-type=electric]{--tag:#ffda43}
+main .bs-move[data-type=ice]{--tag:#7dffff}main .bs-move[data-type=fighting]{--tag:#ff646c}main .bs-move[data-type=poison]{--tag:#e087f5}main .bs-move[data-type=ground]{--tag:#e3aa68}
+main .bs-move[data-type=flying]{--tag:#a2afff}main .bs-move[data-type=psychic]{--tag:#ff79aa}main .bs-move[data-type=bug]{--tag:#bbdc4b}main .bs-move[data-type=rock]{--tag:#dbbf80}
+main .bs-move[data-type=ghost]{--tag:#a28bf9}main .bs-move[data-type=dragon]{--tag:#7d87ff}main .bs-move[data-type=dark]{--tag:#c4a8a1}main .bs-move[data-type=steel]{--tag:#bdd4dd}main .bs-move[data-type=fairy]{--tag:#ffafde}main .bs-move[data-type=normal]{--tag:#dde2ed}
+main[data-mode] .battle-screen .bs-move-wrap>.bs-move:is(.selected,:focus-visible,:hover):enabled,
+main[data-mode] .battle-screen[data-v52-single] .bs-console .bs-v52-commands button:is(:focus-visible,:hover):enabled:before{box-shadow:inset 0 0 0 .35cqw #ffe27e,0 0 .75cqw #ffc84c80!important}
+main[data-mode] .battle-screen .bs-move .bs-effectiveness.strong{color:#8effcb!important}
+main[data-mode] .battle-screen .bs-move .bs-effectiveness.weak{color:#ffbeac!important}
+main[data-mode] .battle-screen :is(.bs-v52-party-shade,.bs-rogue-party-shade,.bs-v52-status-shade,.bs-rogue-status-shade){background:linear-gradient(115deg,#07152bef,#184464db)!important}
+main[data-mode] .battle-screen :is(.bs-v52-party-list,.bs-rogue-party-list,.bs-v52-bag-items,.bs-party-grid,.bs-target-grid) button{
+ background:var(--paper)!important;color:var(--ink-deep)!important;border-radius:.7cqw!important;border-color:#acc9d9!important;text-shadow:none
+}
+main[data-mode] .battle-screen :is(.bs-v52-party-list,.bs-rogue-party-list,.bs-v52-bag-items,.bs-party-grid,.bs-target-grid) button:is([aria-pressed=true],:focus-visible,:hover):enabled{background:linear-gradient(105deg,#fff0aa,#ffd060)!important;box-shadow:inset .46cqw 0 #e78a21!important}
+main[data-mode] .battle-screen :is(.bs-v52-party-details,.bs-rogue-party-details,.bs-v52-bag-description,.bs-v52-status-field,.bs-move-tooltip){background:var(--enamel)!important;color:white!important;border-color:#83cbd3!important}
+/* Team building and progression */
+main .rc-shell :is(.rogue-starters-screen,.rogue-wave-clear,.rogue-move-learn,.rogue-classic-rewards,.rogue-ranking){
+ background:linear-gradient(140deg,#e3f3f6,#edf1fa 58%,#fff7dc)!important;color:#1b354f;
+ --rss-cream:#f8fbff;--rss-ink:#18324c;--rss-teal:#167970;--rss-amber:#ffce55
+}
+main .rc-shell .rogue-starters-screen :is(.rss-catalog,.rss-party,.rss-catalog-controls,.rss-detail,.rss-detail-body){background:#eef6fa!important;border-color:#b3cbd9!important}
+main .rc-shell .rogue-starters-screen .rss-mon-grid{background:radial-gradient(#a4bfc970 1px,transparent 1.5px) 0 0/14px 14px,#dbe9f2}
+main .rc-shell .rogue-starters-screen .rss-mon{
+ background:radial-gradient(ellipse at 50% 64%,#9ccfd555 0 22%,transparent 24%),var(--paper)!important;
+ border:1px solid #afced8!important;border-radius:11px!important;box-shadow:0 3px 0 #a9c1d1!important;color:#173451
+}
+main .rc-shell .rogue-starters-screen .rss-mon.is-locked{background:#d0ddea!important;box-shadow:none!important}
+main .rc-shell .rogue-starters-screen .rss-mon.is-chosen{background:linear-gradient(145deg,#f0fff4,#b1f5e5)!important;border-color:#14877d!important}
+main .rc-shell .rogue-starters-screen .rss-mon:is(.is-focused,:focus-visible){background:linear-gradient(125deg,#fff6c9,#ffd363)!important;box-shadow:inset 0 0 0 2px #fff9df,0 0 0 2px #f5a62a,0 4px 0 #ad7423!important}
+main .rc-shell .rogue-starters-screen .rss-detail-heading{
+ background:linear-gradient(110deg,#112d48ef,#23506dc9),url(/game/battle/biomes/meadow.svg) center/cover!important;
+ border-bottom:3px solid #55cebd!important;color:white
+}
+main .rc-shell .rss-detail-heading :is(h3,.rss-eyebrow){color:white!important}
+main .rc-shell .rss-detail-sprite,main .rc-shell .rml-sprite-stage,main .rc-shell .rwc-hero-pokemon{
+ background:radial-gradient(circle,#a8fff8a1,transparent 68%),repeating-conic-gradient(from 5deg,#ffffff17 0deg 8deg,transparent 8deg 23deg)!important;border-radius:50%
+}
+main .rc-shell :is(.rss-detail-sprite,.rc-mon,.rwc-party-mon,.rml-sprite-stage,.rcr-choice-art,.rc-machine-pickup) img{filter:drop-shadow(0 5px 3px #07244038)}
+main .rc-shell :is(.rss-generations,.rss-detail-tabs,.rss-pane-nav) button:is(.active,[aria-selected=true],[aria-pressed=true]){
+ background:#166e76!important;color:white!important;border-color:#10515d!important;border-radius:7px
+}
+main .rc-shell :is(.rc-mon,.rwc-party-mon,.rml-slot,.rss-move,.rcr-service,.rcr-target,.rr-personal,.rc-egg-inventory-row){
+ background:var(--paper)!important;border:1px solid var(--line)!important;border-radius:12px!important;box-shadow:0 3px #19395824!important;color:var(--ink-deep)!important
+}
+main .rc-shell :is(.rml-slot,.rcr-target,.rcr-service):is([aria-pressed=true],.is-selected,.selected,:focus-visible){background:#fff1bd!important;box-shadow:inset 0 0 0 2px #eda625!important}
+main .rc-shell .rc-mon[data-vital]{border-left:5px solid var(--hp-base,#8c9cab)!important}
+main .rc-shell .rc-mon[data-vital=out] img{filter:grayscale(1);opacity:.6}
+main .rc-shell .rc-move-list span{background:#dfedf6;border-radius:6px;color:#183751}
+main .rc-shell :is(.rc-decision,.rml-new-move,.rwc-journey,.rcr-detail,.rc-draw-summary){
+ background:radial-gradient(ellipse at 100% 0,#c1f1ea,transparent 50%),var(--paper)!important;border:2px solid #a8cfdc!important;
+ border-radius:16px!important;box-shadow:0 6px #0a203d35,0 14px 32px #09223920!important;color:#132f4e!important
+}
+main .rc-shell .rc-decision :is(h2,h3,p){color:#153653!important}
+main .rc-shell .rc-decision>.rogue-eyebrow{color:#10686d}
+.path-options{display:flex;flex-wrap:wrap;gap:clamp(7px,1vw,16px);width:100%;justify-content:center}
+.path-options button{isolation:isolate;position:relative;overflow:hidden;flex:1 1 145px;max-width:310px;min-height:clamp(90px,22dvh,210px);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;background:#153c54;border:2px solid #306279;border-radius:12px;padding:12px;color:white;cursor:pointer}
+.path-options button img,.path-options button:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.path-options button:after{content:"";background:linear-gradient(transparent 20%,#061933de);z-index:-1}
+.path-options small{font:800 11px system-ui;letter-spacing:.1em;background:#0e253fe0;color:#ffe387;padding:4px 7px;border-radius:5px}
+.path-options strong{width:100%;display:flex;justify-content:space-between;align-items:center;font-size:clamp(15px,1.6vw,21px);text-shadow:0 2px 2px #061429}
+.path-options button:is(:hover,:focus-visible){border-color:#ffd766;box-shadow:0 0 0 2px #9c6821}
+main .rc-shell .rogue-classic-rewards .rcr-choice{
+ --shine:#88a5b7;background:linear-gradient(165deg,color-mix(in srgb,var(--shine) 21%,white),#fff 70%)!important;
+ border:2px solid var(--shine)!important;border-radius:14px!important;box-shadow:0 4px var(--shine),0 9px 17px #1f315325!important
+}
+main .rc-shell .rogue-classic-rewards .rcr-choice.tier-1{--shine:#29b797}
+main .rc-shell .rogue-classic-rewards .rcr-choice.tier-2{--shine:#428fed}
+main .rc-shell .rogue-classic-rewards .rcr-choice.tier-3{--shine:#a073eb}
+main .rc-shell .rogue-classic-rewards .rcr-choice.tier-4{--shine:#f3a929}
+main .rc-shell .rcr-choice .rcr-choice-art{background:radial-gradient(closest-side,#fff 2%,transparent 90%),repeating-conic-gradient(from 12deg at 50% 50%,#ffffff47 0deg 9deg,transparent 10deg 26deg)}
+main .rc-shell .rcr-choice .rcr-choice-art:before{background:radial-gradient(circle,white 30%,transparent 72%)!important;box-shadow:0 0 22px color-mix(in srgb,var(--shine) 55%,transparent)}
+main .rc-shell .rogue-classic-rewards .rcr-choice:is(.is-selected,:hover):enabled{outline:3px solid #143a56;outline-offset:2px}
+main .rc-shell .rc-gacha .rc-machine{
+ border-radius:16px!important;background:radial-gradient(ellipse at 50% 48%,#e1ffff,#b8d5eb 64%,#eaf6ff)!important;border-color:#87afc6!important;
+ box-shadow:inset 0 2px #fff,0 4px #102e53!important;color:#1a354b
+}
+main .rc-shell .rc-gacha .rc-machine.selected{background:radial-gradient(ellipse,#fff9de,#ffd372)!important;box-shadow:inset 0 0 0 3px #fff6ca,0 0 0 2px #f7b137,0 5px #885522!important}
+main .rc-shell .rc-machine-glass{box-shadow:inset 5px 6px 12px #ffffffab,inset -6px -6px 14px #17527342,0 6px 14px #15365224!important}
+main .rc-shell .rr-list> :nth-child(1) .rr-place{background:#ffd166;color:#553409}
+main .rc-shell .rr-list> :nth-child(2) .rr-place{background:#d1dfea;color:#20354a}
+main .rc-shell .rr-list> :nth-child(3) .rr-place{background:#e7b08b;color:#573113}
+/* Map, partner, inventory, story and field controls */
+main[data-mode=adventure] :is(.cloud-adventure-view,.adv-intro,.adv-sheet){--adv-ink:#17334a;--adv-muted:#445f72;--adv-paper:#fbfdff;--adv-line:#abc6d3;--adv-soft:#e8f2f8;--adv-green:#0b736c}
+main[data-mode=adventure] .adv-intro{
+ background:linear-gradient(105deg,#fffffff5,#f4fff4ce),url(/game/battle/biomes/metropolis.svg) center/cover!important;
+ border:2px solid #aad3e3;border-radius:16px;box-shadow:var(--edge);color:#16334e
+}
+main[data-mode=adventure] :is(.adv-route-bar,.adv-field-top,.adv-field-bottom,.adv-sheet>header,.adv-toolbar button:not(.adv-ready)){
+ background:var(--enamel)!important;border-color:#41637d!important;color:white!important
+}
+main[data-mode=adventure] :is(.adv-route-bar p,.adv-route-bar>button,.adv-field-top span,.adv-sheet>header h2){color:#f1fbff!important}
+main[data-mode=adventure] .adv-toolbar button{box-shadow:var(--edge);border-radius:10px;font-weight:800}
+main[data-mode=adventure] .adv-toolbar button.adv-ready{background:linear-gradient(120deg,#ffed9c,#ffc55f);color:#182643}
+main[data-mode=adventure] .adv-field-wrap:after{content:"";position:absolute;pointer-events:none;inset:0;box-shadow:inset 0 0 28px #041d3945}
+main[data-mode=adventure] :is(.adv-sidebar>article,.adv-sheet,.adv-manage-mon,.adv-starters>button,.adv-products>article){background:var(--paper);border:1px solid #abcbdc;border-radius:14px;box-shadow:0 4px 10px #0a293d20}
+main[data-mode=adventure] .adv-partner-art{border-radius:12px;background:linear-gradient(#d2eff54a,#eafeff42),url(/game/battle/biomes/meadow.svg) center/cover;box-shadow:inset 0 0 0 1px #10303933}
+main[data-mode=adventure] .adv-partner-art img{filter:drop-shadow(0 5px 2px #14233350)}
+main[data-mode=adventure] .adv-sheet::backdrop{background:#071428ad}
+main[data-mode=adventure] .adv-sheet>header>button{background:#fff;color:#102742;border-radius:8px}
+@keyframes revealPanel{from{opacity:.25;translate:0 7px}to{opacity:1;translate:0 0}}
+@keyframes selectionPop{from{opacity:.5;scale:.82}70%{scale:1.05}to{opacity:1;scale:1}}
+@media(prefers-reduced-motion:no-preference){
+ main .rc-shell :is(.rss-detail-sprite,.rc-machine.selected .rc-machine-body){animation:selectionPop .28s ease-out}
+ main :is(.path-options button,.adv-sheet[open],.rc-mon,.rc-decision,.rml-slot,.rwc-party-mon,.adv-sidebar>article),main .battle-screen:not(.bs-no-motion) :is(.bs-v52-party-list,.bs-v52-party-details,.bs-v52-bag-items,.bs-move-grid){animation:revealPanel .19s ease-out}
+ main :is(.path-options img,.rss-mon img,.rcr-choice-art img){transition:scale .21s ease}
+ main :is(.path-options button,.rss-mon:not(.is-locked),.rcr-choice):enabled:hover img{scale:1.08}
+}
+@media(max-width:600px),(max-height:520px){
+ main[data-mode] .workspace .rc-shell.rc-shell{border-radius:6px!important;border-width:1px!important;box-shadow:none!important}
+ .path-options button{min-height:80px;flex-basis:110px;padding:7px}
+ main .rc-shell .rogue-classic-rewards .rcr-choice{border-radius:8px!important}
+}
+main[data-mode] .battle-screen .bs-multi-vitals .bs-hud{background:linear-gradient(110deg,#fdfffe,#d9eaf6)!important;color:#162f49!important;border-left:3px solid #ed8068;border-radius:7px;box-shadow:0 2px 6px #081d3c44}
+main[data-mode] .battle-screen .bs-multi-vitals.is-own .bs-hud{border-color:#36baa0}
+main[data-mode] .battle-screen .bs-multi-vitals .bs-hud :is(.bs-name,.bs-name b,.bs-level){color:#162f49!important;text-shadow:none}
+
+/* A single size calculation for both game modes, independent of CSS load order. */
+main .battle-screen[data-v52-single=true] .bs-scene .bs-combatant[data-sized=true]{
+ width:var(--v52-art-width)!important;max-width:none!important
+}
+main .battle-screen[data-v52-single=true] .bs-combatant[data-sized=true] .bs-form-effects{
+ scale:1!important;transform-origin:var(--v52-origin-x,50%) var(--v52-origin-y,100%)
+}
+main .battle-screen[data-multi=true] .bs-scene .bs-combatant .bs-form-effects{
+ scale:var(--duo-size,calc(var(--figure,1)*var(--bs-species-scale,1)))!important
+}
+main .battle-screen .bs-combatant .bs-form-effects>img{object-fit:contain}
+main .battle-screen[data-v52-single=true] .bs-combatant[data-sized=true] .bs-form-effects[data-giant=true]:not([data-transforming=true]){transform:scale(1.25)}
+main .battle-screen[data-v52-single=true] .bs-combatant-foe[data-sized=true] .bs-form-effects[data-giant=true]:not([data-transforming=true]){transform:scale(1.12)}
+/* Text sizes depend on the battlefield width, not the browser window. */
+main .battle-screen .bs-settings>div{
+ flex-direction:column!important;gap:7px!important;background:#11263bfd!important;
+ color:#fff!important;padding:12px!important;border:1px solid #7396ad!important;
+ border-radius:10px;box-shadow:0 10px 30px #06162960;max-height:min(68dvh,calc(100dvh - 76px))!important;overflow:auto!important
+}
+main .battle-screen .bs-settings>div label{display:flex;align-items:center;gap:7px;min-height:32px;font:700 14px/1.3 system-ui,sans-serif!important;color:white!important}
+main .battle-screen .bs-settings>div select{margin-left:auto;min-width:88px;padding:4px 7px;border-radius:6px;background:#eaf7ff;color:#132c43;border:0;font:700 14px/1.35 system-ui}
+main .battle-screen .bs-settings>div small{color:#c4d7e4}
+main .battle-screen[data-v52-single] .bs-console .bs-v52-commands button .bs-v52-label{
+ background:linear-gradient(113deg,color-mix(in srgb,var(--tag,#b5e1fc) 28%,#12233c),#102039 82%)!important;
+ color:white!important;border-radius:.85cqw!important;box-shadow:inset .47cqw 0 var(--tag,#85e6ff),inset 0 0 0 1px #ffffff50;
+ font-size:calc(clamp(11px,3.1cqw,26px)*var(--letter))!important;line-height:1.08;font-weight:800;gap:.36cqw
+}
+main .battle-screen[data-v52-single] .bs-v52-commands button:is(:focus-visible,:hover):enabled .bs-v52-label{outline:2px solid #ffdb6c;outline-offset:-2px}
+main .battle-screen[data-v52-single] .bs-v52-utilities button .bs-v52-label{font-size:calc(clamp(10px,2.55cqw,21px)*var(--letter))!important;font-weight:700}
+main .battle-screen[data-v52-single] .bs-scene .bs-hud .bs-name b{font-size:calc(clamp(11px,3.04cqw,27px)*var(--letter))!important;font-weight:800!important;letter-spacing:-.035em}
+main .battle-screen[data-v52-single] .bs-hud .bs-name>span:not(.bs-type-symbols){font-size:calc(clamp(9px,2.35cqw,19px)*var(--letter))!important}
+main .battle-screen[data-v52-single] .bs-console .bs-move-name b{font-size:calc(clamp(10px,2.85cqw,24px)*var(--letter));font-weight:750!important;line-height:1.08!important}
+main .battle-screen[data-v52-single] .bs-console :is(.bs-move-compact-pp,.bs-effectiveness){font-size:calc(clamp(9px,2.34cqw,20px)*var(--letter))!important;font-weight:650;letter-spacing:-.025em;line-height:1.08!important}
+main .battle-screen[data-v52-single] .bs-console .bs-narration .bs-log-lines p{font-size:calc(clamp(11px,2.93cqw,24px)*var(--letter))!important;line-height:1.26!important}
+main .battle-screen[data-multi=true] :is(.bs-name b,.bs-move-name b,.bs-command-tabs button,.bs-log-lines p){font-size:calc(clamp(11px,1.7cqw,18px)*var(--letter))!important;letter-spacing:-.03em}
+main .battle-screen .bs-fx-layer .bs-float{font-size:calc(clamp(15px,4cqw,38px)*var(--letter))!important;font-weight:1000;font-variant-numeric:tabular-nums;letter-spacing:-.04em;paint-order:stroke fill;-webkit-text-stroke:.1em #10213b}
+/* The hit, heal, entry and charge clocks derive from the actual replay duration. */
+.battle-light{position:absolute;inset:0;pointer-events:none;--t:min(620ms,var(--bs-fx-duration));--glow:var(--bs-fx,#ffdb77);--x:var(--bs-target-x);--y:var(--bs-target-y);--floor:var(--bs-target-ground-y)}
+.battle-light[data-cue=charge]{--x:var(--bs-actor-x);--y:var(--bs-actor-y);--floor:calc(var(--y) + 11%)}
+.battle-light[data-cue=arrival]{--glow:#8ff5ff;--t:min(330ms,calc(var(--bs-fx-duration)*.29))}
+.battle-light[data-cue=heal]{--glow:#46efb7}
+.battle-light[data-grade="3"]{--glow:#ffbc41}
+.battle-light .light-pool,.battle-light .light-wave{position:absolute;left:var(--x);top:var(--floor);width:28%;height:11%;translate:-50% -50%;border-radius:50%;animation:poolPulse var(--t) ease-out both;background:radial-gradient(ellipse,#fff9,var(--glow) 24%,transparent 68%);mix-blend-mode:screen}
+.battle-light .light-wave{border:.35cqw solid #ffffffe6;box-shadow:inset 0 0 1cqw var(--glow),0 0 .7cqw var(--glow);background:none;animation-name:groundWave}
+.battle-light .light-sparks{position:absolute;left:var(--x);top:var(--y)}
+.battle-light .light-sparks i{position:absolute;width:clamp(3px,.9cqw,11px);aspect-ratio:1;background:#fff;box-shadow:0 0 .8cqw .35cqw var(--glow);border-radius:50%;animation:burstSpeck calc(var(--t)*.82) cubic-bezier(.13,.65,.25,1) calc(var(--delay)*var(--t)) both}
+.battle-light[data-cue=charge] :is(.light-sparks i,.light-wave){animation-direction:reverse}
+.battle-light[data-cue=heal] .light-sparks i{background:#b6ffdc;clip-path:polygon(35% 0,65% 0,65% 35%,100% 35%,100% 65%,65% 65%,65% 100%,35% 100%,35% 65%,0 65%,0 35%,35% 35%);width:1.7cqw}
+.battle-light[data-grade="3"]:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at var(--x) var(--y),transparent 20%,#220a336b);animation:poolPulse var(--t) both}
+.battle-screen[data-presentation-paused=true] .battle-light *{animation-play-state:paused!important}
+@keyframes groundWave{0%{scale:.14;opacity:0}16%{opacity:1}100%{scale:1.4;opacity:0}}
+@keyframes poolPulse{0%,100%{opacity:0}22%{opacity:.85}}
+@keyframes burstSpeck{0%{opacity:0;transform:translate(0,0) scale(.1)}17%{opacity:1}68%{opacity:.92}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.55)}}
+@media(prefers-reduced-motion:reduce){.battle-light{display:none}}
+/* Keep secondary text readable on narrow screens. */
+@media(max-width:650px) and (orientation:portrait){
+ main .rc-shell :is(.rss-mon-name,.rcr-choice-copy strong,.rwc-mon-name,.rc-move-list span,.rml-slot-copy strong,.rc-machine-label),
+ main .cloud-adventure-view :is(.adv-route-bar p,.adv-toolbar button,.adv-field-top,.adv-field-bottom){font-size:clamp(12px,3.32vw,15px);line-height:1.23;letter-spacing:-.035em}
+ main .rc-shell :is(.rc-decision p,.rml-description,.rcr-current-description),main .cloud-adventure-view :is(.adv-dialogue,.adv-objective p){font-size:clamp(14px,3.8vw,17px);line-height:1.48;word-break:keep-all;overflow-wrap:anywhere}
+}
+main .battle-screen[data-v52-single=true] .bs-settings[open]>div{max-height:min(42cqw,65dvh)!important;overscroll-behavior:contain}

@@ -4,6 +4,7 @@ Verified on 2026-11-02. The game uses the following distinct sources; a software
 
 | Content | Source / version | Use and conditions |
 | --- | --- | --- |
+| Seeded random fraction | Phaser 4.2.1 `RandomDataGenerator` | Adapted under MIT; see `licenses/PHASER-RANDOM-MIT.txt`. |
 | Species, forms, Korean names, growth, evolution conditions and raw learnsets | [PokéAPI CSV](https://github.com/PokeAPI/pokeapi/tree/6b8db7f3cb31cfaa37cb74e5c3edff124bcba5ce/data/v2/csv), pinned commit `6b8db7f3cb31cfaa37cb74e5c3edff124bcba5ce` | Imported by `scripts/import-pokedex.mjs`. PokéAPI's BSD-style notice is retained at `public/licenses/pokeapi.txt`; retain copyright, conditions and disclaimer and do not imply endorsement. Pokémon names/trademarks remain with their owners. |
 | Battle rules, current level learnsets and compatible move pools | [`@pkmn/sim` 0.10.12](https://github.com/pkmn/ps/tree/main/sim) | MIT; license retained at `public/licenses/pkmn-sim.txt`. Generated catalogs in `data/rules.json`, `learnsets-modern.json` and `move-pools.json`. Modern custom singles, not every historical cartridge ruleset. |
 | Pokémon art and sprites, including shiny variants | [PokéAPI sprites](https://github.com/PokeAPI/sprites), [repository documentation](https://github.com/PokeAPI/sprites/blob/master/README.md) | Remote official-artwork/default sprite paths. Repository documents distribution/use of sprites; original character/artwork rights remain separate. Some cosmetic form records share art, and missing assets use fallback. No blanket commercial art license or rights-holder endorsement is claimed. |
@@ -46,3 +47,10 @@ Runtime images currently depend on the remote repositories above. `components/po
 
 - data/starter-option-descriptions.json의 특성 한국어 설명은 설치된 MIT @pkmn/sim 0.10.12의 설명을 바탕으로 프로젝트에서 요약·번역했다. scripts/localize-starter-abilities.mjs로 재생성하며, 포켓로그 전용 볼줍기/꿀모으기/도주 효과 설명은 해당 프로젝트 구현을 따른다. 효과 동등성 전수 확인을 뜻하지 않는다.
 
+
+- `data/rogue-mysterious-challengers-dialogue-ko-pinned.json` is the Korean Mysterious Challengers dialogue from [PokéRogue locales, commit 616cf3eb6b1b15e48784ff138ca7748ea63ed258](https://github.com/pagefaultgames/pokerogue-locales/blob/616cf3eb6b1b15e48784ff138ca7748ea63ed258/ko/mystery-encounters/mysterious-challengers-dialogue.json). The locale repository is distributed under AGPL-3.0; see the existing locale attribution and license discussion above.
+- `data/rogue-weird-dream-dialogue-ko-pinned.json` is the [Korean Weird Dream dialogue at PokéRogue locales commit 616cf3eb6b1b15e48784ff138ca7748ea63ed258](https://github.com/pagefaultgames/pokerogue-locales/blob/616cf3eb6b1b15e48784ff138ca7748ea63ed258/ko/mystery-encounters/weird-dream-dialogue.json). The locale repository is distributed under AGPL-3.0; see the existing locale attribution above.
+
+- `data/rogue-expert-breeder-dialogue-ko-pinned.json` is the [Korean Expert Pokémon Breeder dialogue at PokéRogue locales commit 616cf3eb6b1b15e48784ff138ca7748ea63ed258](https://github.com/pagefaultgames/pokerogue-locales/blob/616cf3eb6b1b15e48784ff138ca7748ea63ed258/ko/mystery-encounters/the-expert-pokemon-breeder-dialogue.json). The locale repository is distributed under AGPL-3.0; see the existing locale attribution above.
+
+- `data/rogue-clowning-around-dialogue-ko-pinned.json` is the [Korean Clowning Around dialogue at PokéRogue locales commit 616cf3eb6b1b15e48784ff138ca7748ea63ed258](https://github.com/pagefaultgames/pokerogue-locales/blob/616cf3eb6b1b15e48784ff138ca7748ea63ed258/ko/mystery-encounters/clowning-around-dialogue.json). The locale repository is distributed under AGPL-3.0; see the existing locale attribution above.

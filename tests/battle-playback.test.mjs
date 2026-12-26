@@ -54,6 +54,12 @@ remount.cancel();
 assert.equal(await interruptedMount, false);
 assert.equal(await remount.play([], 'strict-mode'), true, 'StrictMode cancellation must not poison the source key');
 
+const dynamicFrames = [];
+const dynamic = new BattlePlaybackController({onFrame:frame=>dynamicFrames.push(frame),durationMs:20,gapMs:0,maxDurationMs:events=>events.some(item=>item.kind==='switch')?60:5});
+assert.equal(await dynamic.play([{side:0,kind:'switch'},event],'dynamic:1'),true);
+assert.equal(dynamicFrames.filter(frame=>frame.event).length,2,'A switch-specific budget preserves subsequent events in order');
+assert.ok(dynamicFrames.find(frame=>frame.event?.kind==='switch').durationMs>5,'Switch event is not compressed to the default budget');
+
 const gate = new BattleSubmissionGate();
 assert.equal(gate.enter('decision:1'), true);
 assert.equal(gate.enter('decision:1'), false, 'Same-render double commands are blocked');
@@ -65,6 +71,12 @@ gate.release('decision:2');
 assert.equal(gate.enter('decision:2'), true);
 
 const sample = { teams: [[{boxId:'a',hp:10,maxHp:30}], [{boxId:'b',hp:4,maxHp:40},{boxId:'c',hp:20,maxHp:40}]], before: [[{boxId:'a',hp:30,maxHp:30}], [{boxId:'b',hp:40,maxHp:40},{boxId:'c',hp:40,maxHp:40}]], active:[0,1], beforeActive:[0,0] };
+const legacySprite={teams:[[{boxId:'p',id:4,battleAppearance:'charmander',sourceBackImage:'back.png',hp:5}],[]],before:[[{boxId:'p',id:4,battleAppearance:'charmander',hp:10}],[]],active:[0,0]};
+assert.equal(battleDisplay(legacySprite,true).teams[0][0].sourceBackImage,'back.png');
+assert.equal(battleDisplay(legacySprite,true).teams[0][0].hp,10,'legacy recovery cannot replace earlier HP');
+for(const changed of [{id:5},{boxId:'other'},{battleAppearance:'charizardmegax'},{shiny:true}]){const different=structuredClone(legacySprite);Object.assign(different.teams[0][0],changed);assert.equal(battleDisplay(different,true).teams[0][0].sourceBackImage,undefined,'do not borrow an image from a different individual or form');}
+const explicit=structuredClone(legacySprite);explicit.before[0][0].sourceBackImage=null;assert.equal(battleDisplay(explicit,true).teams[0][0].sourceBackImage,null,'an explicit earlier image decision wins');
+const ambiguous=structuredClone(legacySprite);ambiguous.teams[0].push({...ambiguous.teams[0][0]});assert.equal(battleDisplay(ambiguous,true).teams[0][0].sourceBackImage,undefined,'duplicate identifiers are ambiguous');
 let display = battleDisplay(sample, true);
 assert.equal(display.teams[1][0].hp, 40, 'The final HP must not leak into the pre-impact view');
 display = applyBattleEvent(display, {side:0,targetSide:1,boxId:'b',kind:'damage',hp:4,maxHp:40,amount:36});
@@ -74,4 +86,10 @@ display = applyBattleEvent(display, {side:1,targetSide:1,boxId:'c',kind:'switch'
 assert.equal(display.active[1],1);
 display = applyBattleEvent(display, {side:1,targetSide:0,boxId:'a',kind:'damage',hp:10,maxHp:30,amount:20});
 assert.equal(display.teams[0][0].hp,10,'Absolute side numbers must remain correct for side=1 viewers');
+const doubles={teams:[[{boxId:'left',hp:30,maxHp:30},{boxId:'right',hp:30,maxHp:30},{boxId:'nextLeft',hp:20,maxHp:20},{boxId:'nextRight',hp:25,maxHp:25}],[{boxId:'foeLeft',hp:30,maxHp:30},{boxId:'foeRight',hp:30,maxHp:30}]],active:[0,0],activeBySide:[[0,1],[0,1]]};
+let shown=battleDisplay(doubles);
+shown=applyBattleEvent(shown,{kind:'switch',side:0,activeSlot:1,boxId:'nextRight',hp:25,maxHp:25});
+assert.deepEqual(shown.activeBySide,[[0,3],[0,1]],'A right-slot switch must leave the other three actors intact');
+shown=applyBattleEvent(shown,{kind:'switch',side:0,activeSlot:0,boxId:'nextLeft',hp:20,maxHp:20});
+assert.deepEqual(shown.activeBySide,[[2,3],[0,1]],'Sequential switch events preserve each side and slot');
 console.log('Battle playback cancellation, revision deduplication, unique FX keys, and reduced motion: passed');

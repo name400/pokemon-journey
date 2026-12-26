@@ -1,0 +1,8 @@
+# Mission 30 tournament rosters
+
+[The original tournament listing](https://www.serebii.net/legendsz-a/mainmissions/reachingrankb.shtml) gives the moves and Mega Stones for Canari, Ivor, Corbeau, and Jacinthe. Newly started battles use those moves and their respective Eelektrossite, Falinksite, Scolipite and Clefablite. The existing turn-based opponent AI decides when to Mega Evolve. The Zygarde fight keeps its previous provisional moves because this listing does not specify them; Plus Moves and the original real-time behavior are not represented.
+
+Previously saved in-progress combat snapshots are not rewritten. Existing round, win, reward and party state are retained. An isolated API test checks each newly created team and reload, all four Mega Evolutions in separate engine battles, forfeiture and an old snapshot. The Jacinthe victory and one-time reward path are checked with opponents set to 1 HP and asleep; this validates progression but does not establish normal-play balance. Original hardware and production were not tested.
+
+
+Lebanne 대결에 관해서는 출처의 미션 번호와 편성이 다르다. [미션 26 공략](https://www.thonky.com/pokemon-legends-z-a/main-mission-26-an-invitation-from-the-sbc)은 호텔의 세 연전 마지막에 세 마리와 메가드래캄을, [미션 30 자료](https://www.serebii.net/legendsz-a/mainmissions/reachingrankb.shtml)는 네 마리 편성의 대결을 설명한다. 두 자료가 같은 사건을 서로 다른 미션에 분류할 가능성이 있어, 직전 버전에서 추가했던 별도 필수 재대결을 철회했다. 미션 26의 기존 세 연전을 유지하면서 새 Lebanne 배틀의 드래캄에 드래캄나이트를 장착한다. 기술은 여전히 초안이다. 이미 시작된 전투와 저장된 플래그는 변경하지 않고, 잠시 추가됐던 조건이 저장돼 있어도 토너먼트를 막지 않는다. 격리 API에서 세 연전의 마지막 배틀·메가진화·패배·승리와 구형 전투 및 토너먼트 저장을 검사했다. 승리 흐름 검사는 상대를 약화한 조건이다. 원작 실기 확인은 남아 있다.
