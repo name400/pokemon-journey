@@ -54,3 +54,7 @@ Runtime images currently depend on the remote repositories above. `components/po
 - `data/rogue-expert-breeder-dialogue-ko-pinned.json` is the [Korean Expert Pokémon Breeder dialogue at PokéRogue locales commit 616cf3eb6b1b15e48784ff138ca7748ea63ed258](https://github.com/pagefaultgames/pokerogue-locales/blob/616cf3eb6b1b15e48784ff138ca7748ea63ed258/ko/mystery-encounters/the-expert-pokemon-breeder-dialogue.json). The locale repository is distributed under AGPL-3.0; see the existing locale attribution above.
 
 - `data/rogue-clowning-around-dialogue-ko-pinned.json` is the [Korean Clowning Around dialogue at PokéRogue locales commit 616cf3eb6b1b15e48784ff138ca7748ea63ed258](https://github.com/pagefaultgames/pokerogue-locales/blob/616cf3eb6b1b15e48784ff138ca7748ea63ed258/ko/mystery-encounters/clowning-around-dialogue.json). The locale repository is distributed under AGPL-3.0; see the existing locale attribution above.
+
+## Journey battle landscapes
+
+The scenery in `public/game/scenery/` was generated for this project using OpenAI image generation and encoded as WebP. These landscapes are original illustrations. Battle effects are drawn procedurally in the browser.

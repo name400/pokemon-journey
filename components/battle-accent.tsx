@@ -39,7 +39,13 @@ export function playAccent(ctx:AudioContext,e:BattleVisualEvent,speed:number){
  else if(e.kind==='move'){
   const freq=({electric:920,fire:166,water:345,ice:760,psychic:590,grass:460} as Record<string,number>)[e.type||'']||290;
   note(freq*.5,freq*1.6,.16,.025,0,'triangle');
-  if(e.category==='special')note(freq,2*freq,.14,.014,.05);
+  if(e.category==='special'){
+   note(freq,2*freq,.14,.014,.05);
+   if(e.type==='electric')for(let i=0;i<5;i++)note(1750-i*93,260,.057,.012,.19+i*.045,'sawtooth');
+   else if(e.type==='water'||e.type==='ice')for(let i=0;i<4;i++)note(355+i*75,986+i*140,.1,.022,.15+i*.06);
+   else if(e.type==='fire'){note(248,48,.34,.042,.16,'triangle');note(138,65,.28,.014,.2,'sawtooth');}
+   else note(freq*1.6,freq*.6,.23,.018,.16,'triangle');
+  }else if(e.category==='physical'){note(540,95,.13,.025,.12,'triangle');note(160,62,.095,.033,.16);}
  }else note(440,264,.1,.018,0,'triangle');
 }
 
