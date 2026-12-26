@@ -81,3 +81,30 @@ main[data-mode] .battle-screen[data-multi=true] .bs-scene .bs-multi-vitals .bs-h
 @media(min-aspect-ratio:2/3){
  main[data-mode] .rc-shell.is-battle .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-move-grid{top:47%}
 }
+
+/* Status and HP must never compete for the same line. */
+main[data-mode] .battle-screen[data-v52-single=true] .bs-scene>.bs-hud>.bs-status{
+ position:absolute!important;inset:0 0 auto auto!important;max-width:48%;white-space:nowrap;
+ color:#332306!important;background:#ffdd79!important;border:1px solid #765527;border-radius:1cqw;
+ text-shadow:none;font:800 clamp(8px,2cqw,22px)/1.05 sans-serif;margin:0;padding:.27cqw .6cqw
+}
+main[data-mode] .battle-screen[data-v52-single=true] .bs-console .bs-move-cursor{display:none}
+main[data-mode] .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true]{
+ & .bs-console .bs-v52-commands button .bs-v52-label{display:flex;align-items:center;gap:.5cqw;font-weight:700}
+ & .bs-console .bs-v52-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:1.1em;line-height:1}
+ & .bs-console :is(.bs-move,.bs-v52-commands button,.bs-v52-utilities button):focus-visible{outline:1px solid #ffd564;outline-offset:-1px}
+ & .bs-console .bs-move-grid .bs-move-wrap>.bs-move:is(:hover,:focus-visible):enabled{outline-width:1px;outline-offset:-1px}
+ &[data-battle-panel=moves] .bs-console .bs-classic-backbar{gap:1cqw}
+ &[data-battle-panel=moves] .bs-console .bs-classic-backbar button{width:auto;min-width:var(--v52-touch-size);padding:0}
+ &[data-battle-panel=moves] .bs-console .bs-classic-backbar button span{
+  display:block;background:#112540ee;border:1px solid #88a9c2;padding:1cqw 1.4cqw;border-radius:1cqw;
+  font:700 clamp(6px,calc(3px + var(--v52-touch-size) / 5),12px)/1.25 sans-serif
+ }
+}
+@media (min-aspect-ratio:2/3){
+ main[data-mode] .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-single=true] .bs-console[data-v52-overlay-ready=true] .bs-move-grid{top:47%}
+}
+@media (max-aspect-ratio:2/3) and (max-width:760px){
+ main[data-mode] .battle-screen[data-v52-single=true] .bs-scene>.bs-hud>.bs-status{font-size:2.7cqw}
+ main[data-mode] .battle-screen[data-v52-single=true] .bs-move-grid .bs-move-wrap .bs-move-tooltip{top:-23cqw!important;max-height:58cqw!important}
+}
