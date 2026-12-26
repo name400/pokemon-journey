@@ -94,10 +94,10 @@ main[data-mode] .cloud-adventure-view .adv-battle-layer .battle-screen[data-v52-
  & .bs-console .bs-v52-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;font-size:1.1em;line-height:1}
  & .bs-console :is(.bs-move,.bs-v52-commands button,.bs-v52-utilities button):focus-visible{outline:1px solid #ffd564;outline-offset:-1px}
  & .bs-console .bs-move-grid .bs-move-wrap>.bs-move:is(:hover,:focus-visible):enabled{outline-width:1px;outline-offset:-1px}
- &[data-battle-panel=moves] .bs-console .bs-classic-backbar{gap:1cqw}
- &[data-battle-panel=moves] .bs-console .bs-classic-backbar button{width:auto;min-width:var(--v52-touch-size);padding:0}
+ &[data-battle-panel=moves] .bs-console .bs-classic-backbar{gap:1cqw;width:max-content;max-width:none;margin-left:1cqw}
+ &[data-battle-panel=moves] .bs-console .bs-classic-backbar button{flex:none;width:max-content;min-width:var(--v52-touch-size);max-width:none;height:auto;max-height:none;min-height:var(--v52-touch-size);padding:0}
  &[data-battle-panel=moves] .bs-console .bs-classic-backbar button span{
-  display:block;background:#112540ee;border:1px solid #88a9c2;padding:1cqw 1.4cqw;border-radius:1cqw;
+  display:block;background:#112540ee;border:1px solid #88a9c2;padding:.65cqw 1.4cqw;border-radius:1cqw;
   font:700 clamp(6px,calc(3px + var(--v52-touch-size) / 5),12px)/1.25 sans-serif
  }
 }
