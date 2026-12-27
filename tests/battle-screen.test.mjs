@@ -88,6 +88,10 @@ assert.match(approvedHP,/class="bs-hp-inside" aria-hidden="true">\d+\/\d+<\/span
 assert.match(approvedHP,/role="progressbar" aria-label="[^"]+ HP"/);
 const v52Commands=renderToStaticMarkup(React.createElement(BattlePanel,{approvedV52:true,battle:{...view,events:[],before:undefined,beforeActive:undefined},battleKey:'v52:commands',title:'命令',busy:false,onCommand(){},onItem(){},onBall(){},onFlee(){}}));
 assert.match(v52Commands,/data-v52-single="true"/);
+assert.match(v52Commands,/class="bs-ask"/);
+assert.match(v52Commands,/무엇을 할까\?/);
+assert.match(v52Commands,/data-decision="true"/);
+assert.doesNotMatch(adventureEntryHTML,/class="bs-ask"/,'The command prompt waits for the entry to finish');
 for(const label of ['싸운다','포켓몬','가방','도망','볼 선택','상태 확인']) assert.ok(v52Commands.includes(label),label);
 const v52Trainer=renderToStaticMarkup(React.createElement(BattlePanel,{approvedV52:true,battle:{...view,events:[],before:undefined,beforeActive:undefined},battleKey:'v52:trainer',title:'트레이너',busy:false,onCommand(){}}));
 assert.match(v52Trainer,/<button disabled=""[^>]*><span class="bs-v52-label">볼 선택<\/span><\/button>/);
@@ -110,6 +114,8 @@ for(const multiplier of [0,.25,.5,1,2,4]){
  const expected={0:'효과 없음',0.25:'효과 매우 별로',0.5:'효과 별로',1:'효과 보통',2:'효과 굉장',4:'효과 매우 굉장'}[multiplier];
  assert.ok(reference.includes(`<span>${expected}</span><span>×${multiplier}</span>`));
  assert.match(reference,/class="bs-move-compact-pp">7\/10<\/span>/);
+ const highlighted=renderToStaticMarkup(React.createElement(MoveCard,{m:move,index:0,locked:false,selected:false,pointed:true,move(){},open:false,onDescription(){},referenceSingle:true}));
+ assert.match(highlighted,/data-pointed="true"/);
 }
 const noPP=renderToStaticMarkup(React.createElement(MoveCard,{m:{id:'empty',name:'PP 없음',typeKey:'normal',pp:0,maxPp:10},index:0,locked:false,selected:false,move(){},open:false,onDescription(){}}));
 assert.match(noPP,/<button[^>]*disabled=""/);

@@ -13,7 +13,7 @@ const palettes={
  field:'469fc8 8ed4e4 e8f5db 76b9ad 448f8b 255b67 6baa69 97cb71 bfdc7c dced99',
  coast:'438dc3 84cfe5 ddfafa 6bb8ca 338daa 235b85 3f9cb4 59bfd1 8cdae0 e0f6cd',
  sand:'6db9dc b4e1e5 fff7d5 d9b27d b17a5b 764960 d79661 edb878 f5cf8c fce4a8',
- city:'4596cc 85c5e4 fcebc1 83afcf 567fa8 304f78 6189ac 88b2c6 a4cbd0 d6e5dc',
+ city:'478ad2 9edaeb fff6d7 8bbdd4 688eae 3f587b 689eac 99c3c4 bddad0 f4f4cc',
  sunset:'7769aa ed9a90 ffdf96 ae8198 785d88 443e69 755f85 a08396 c69493 f7c39a',
  night:'222344 494775 fdba7a 584978 403a66 272641 4a476e 635a86 7b7196 bba2af',
  ice:'73b7db cbeaf5 f8ffff a3cbdf 72a9c7 446793 88b9d3 b6dcea d1eff5 ffffff',
@@ -131,13 +131,17 @@ async function draw(name){
   }
  }
  box(0,0,W,H,sky);box(0,19,W,54,haze);
+ if(theme==='city'||theme==='field'||theme==='coast'){
+  const layers=theme==='field'?['5db1d5','72c2df','87cfe2']:['59a1da','73b7e0','8dcee7'];
+  for(let i=0;i<3;i++)box(0,6+i*5,W,6,layers[i]);
+ }
  for(let x=0;x<W;x+=3)box(x,17+rand(4),3,3,haze);
  const night=['night','fairy','cave'].includes(theme);
  if(night){
   for(let i=0;i<89;i++)box(rand(W),rand(55),1,1,rand(2)?light:shine);
   oval(140,22,12,12,'fff2ba');oval(145,18,10,10,haze);
  }else{
-  oval(146,25,13,13,'fff4c2');
+  oval(163,20,12,12,'fff4c2');
   cloud(-9,23,1);cloud(49,13,1);cloud(155,31,1);cloud(224,17,2);
   for(let i=0;i<4;i++){const x=92+i*9,y=22+Math.abs(2-i)*3;box(x,y,2,1,mid);box(x+2,y+1,1,1,mid);box(x+3,y,2,1,mid)}
  }
@@ -149,7 +153,7 @@ async function draw(name){
   for(let x=-6;x<W;){const w=13+rand(17);tower(x,w,12+rand(20),true);x+=w+rand(9)}
   if(is('metropolis','stadium','laboratory')){
    // Lattice broadcasting tower with a two-storey observation deck.
-   const x=109;
+   const x=126;
    for(let i=0;i<46;i++){
     const w=Math.round(1+Math.pow(i/46,2)*13);
     box(x-w,12+i,2,1,'ad484f');box(x+w,12+i,2,1,'ad484f');
@@ -163,10 +167,19 @@ async function draw(name){
   }
   box(0,53,W,14,mid);
   for(let i=0;i<49;i++)box(rand(W),54+rand(12),5+rand(14),1,far);
-  for(const x of [27,163,297])tree(x,65,28);
+  for(const x of [2,42,80,157,186,284,317]){tree(x,64,24+rand(12));bush(x-8,63,7,true)}
+  // Distant tram crossing the river and the plants along the promenade.
+  if(is('metropolis')){
+   box(0,49,320,2,'537791');box(0,51,320,1,'c0e2df');
+   for(let x=0;x<320;x+=26)box(x,52,4,5,mid);
+   for(let x=89;x<139;x+=19){
+    box(x,42,18,7,'e9eed7');box(x+1,41,15,1,'527799');box(x,47,18,1,'ea6552');
+    for(let j=1;j<16;j+=4)box(x+j,43,3,3,'637fad');
+   }
+  }
   box(0,54,W,2,ink);box(0,54,W,1,shine);box(0,62,W,1,ink);
   for(let i=0;i<W;i+=10)box(i,56,2,10,ink);
-  for(const x of [10,67,189,306]){
+  for(const x of [12,72,185,307]){
    box(x,35,2,31,ink);box(x-2,37,6,3,ink);box(x-3,30,8,7,ink);box(x-2,31,6,5,'fff6b0');box(x-1,28,4,2,ink);
   }
  }else if(cave){
@@ -197,13 +210,19 @@ async function draw(name){
   }else{
    for(let x=0;x<W;x+=9)pine(x,64,9+rand(15));
    if(is('town','dojo','foothills')){house(27,65,51,true);house(110,65,42,false);house(244,65,48,true)}
-   if(is('plains','meadow','foothills'))mill(is('plains')?61:121,66);
+   if(is('plains','meadow','foothills'))mill(is('plains')?132:121,66);
    if(is('temple','ruins','graveyard','power_plant'))for(const x of [12,30,92,150,277,308]){box(x,32,10,35,ink);box(x+1,32,6,35,far);box(x-2,30,14,4,shade)}
    if(theme==='forest'||theme==='ice')for(let x=4;x<W;x+=24+rand(16))pine(x,63,22+rand(34));
    if(theme==='field'||theme==='forest'){
     for(const x of [0,14,93,172,304,318])tree(x,66,24+rand(21));
     for(let x=-5;x<W;x+=14+rand(10))bush(x,69,4+rand(7));
    }
+  }
+ }
+ if(urban||theme==='field'||theme==='forest'){
+  for(const x of [-2,8,18,26,78,91,177,291,301,312,320]){
+   bush(x,66,5+rand(4),true);
+   for(let j=0;j<6;j++){const cx=x-6+rand(13),cy=61+rand(5);box(cx,cy,2,2,j%3?'f58a76':'fbe680');box(cx,cy,1,1,'fff2ce')}
   }
  }
  const stone=urban||is('dojo','temple','ruins','power_plant');
@@ -217,9 +236,20 @@ async function draw(name){
     for(const side of [1,-1])line(160+side*(x-151)*(1+(y-69)/115),y,160+side*(x-151)*(1+(y-69+dh+3)/115),y+dh+3,shade);
    }
   }
+  if(urban){
+   for(let i=0;i<77;i++){
+    const x=rand(W),y=72+rand(102);
+    box(x,y,rand(7)+2,1,rand(2)?sun:shade);
+   }
+   for(const side of [-1,1]){
+    for(let i=0;i<54;i++){
+     const cx=side===1?320-rand(25):rand(25),cy=84+rand(52);box(cx,cy,rand(14)+2,1,shade);
+    }
+   }
+  }
   // Inlaid court markings.
-  for(const k of [1,-1])line(160,94,160+k*180,146,shine,2);
-  oval(160,111,35,15,shine);oval(160,111,31,13,base);box(130,110,61,2,shine);oval(160,111,10,5,shine);oval(160,111,6,3,base);
+  line(0,68,319,147,shine,2);
+  oval(160,108,32,13,shine);oval(160,108,28,11,base);line(132,101,188,115,shine,2);oval(160,108,9,4,shine);oval(160,108,5,2,base);
  }else{
   box(0,81,W,5,beach?'edc883':shade);box(0,86,W,1,beach?'ffe8ab':sun);
   for(let i=0;i<225;i++){
@@ -236,8 +266,18 @@ async function draw(name){
   await sharp(data,{raw:{width:W,height:H,channels:3}}).webp({lossless:true}).toFile(out+name+'-multi.webp');
  }
  // Edge detail is intentionally sparse around each sprite.
- for(const [x,y,w,h] of [[237,82,63,10],[91,136,88,15]]){
-  oval(x,y+3,w,h,shade);oval(x,y+1,w,h,ink);oval(x,y,w,h,shine);oval(x,y,w-3,h-1,shade);oval(x,y,w-6,h-2,beach?'fff1b2':sun);
+ for(const [x,y,w,h] of [[237,85,59,10],[90,130,89,15]]){
+  const meadow=theme==='field'||theme==='forest';
+  const lip=meadow?'508553':shade;
+  oval(x,y+3,w+2,h,lip);oval(x,y+1,w+1,h,ink);oval(x,y,w,h,shine);oval(x,y,w-3,h-1,lip);oval(x,y,w-6,h-2,beach?'fff1b2':sun);
+  if(meadow)for(let j=0;j<37;j++){
+   const a=rand(314)/100,xx=x+Math.cos(a)*(w-3),yy=y+Math.sin(a)*h;
+   line(xx,yy,xx+2,yy-3,shade);line(xx,yy,xx-1,yy-2,sun);
+  }
+  if(urban){
+   oval(x,y,w-9,h-3,ground);oval(x,y,w-11,h-4,sun);
+   for(let j=0;j<6;j++){const a=j*Math.PI/3;box(x+Math.cos(a)*(w-5)-3,y+Math.sin(a)*(h-1),6,1,shine)}
+  }
   for(let i=0;i<18;i++)box(x+rand(w)-w/2,y+rand(h)-h/2,2+rand(5),1,beach?'f3d497':i%3?base:shine);
  }
  await sharp(data,{raw:{width:W,height:H,channels:3}}).webp({lossless:true}).toFile(out+name+'.webp');
