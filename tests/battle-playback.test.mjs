@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { build } from 'esbuild';
+import {battleReadingMs} from '../components/battle-reading.mjs';
 
 await fs.mkdir('.sites-runtime/tests', { recursive: true });
 await build({
@@ -10,6 +11,33 @@ await build({
 });
 const { BattlePlaybackController, BattleSubmissionGate, battleDisplay, applyBattleEvent } = await import('../.sites-runtime/tests/battle-playback.mjs');
 const event = { side: 0, type: 'water', category: 'special', hit: true };
+
+assert.equal(battleReadingMs('효과가 굉장했다!'),1800);
+assert.equal(battleReadingMs('기술에 맞은 상대는 다음 턴에 움직일 수 없다.')>1800,true);
+assert.equal(battleReadingMs('마비!', 'slow'),2700);
+assert.equal(battleReadingMs('마비!', 'fast'),0);
+assert.equal(battleReadingMs('  '),0);
+assert.equal(battleReadingMs('가'.repeat(120)),5000);
+{
+ const frames=[],done=[];
+ const controller=new BattlePlaybackController({
+  durationMs:24,minimumDisplayMs:e=>e.text?75:0,speed:()=>2,gapMs:0,
+  onFrame:f=>frames.push({...f,at:performance.now()}),onEventCompleted:f=>done.push(f.index)
+ });
+ await controller.play([{...event,text:'명중!'},event],'text');
+ const visible=frames.filter(f=>f.event);
+ assert.equal(visible.length,2);
+ assert.equal(visible[0].durationMs,12,'text must not stretch an attack');
+ assert.ok(visible[1].at-visible[0].at>=69,'2x playback must leave the reading time intact');
+ assert.deepEqual(done,[0,1]);
+ assert.ok(frames.some(f=>f.playing&&!f.event&&f.at>visible[0].at&&f.at<visible[1].at));
+ const interrupted=new BattlePlaybackController({onFrame(){},onEventCompleted:()=>done.push(-1),durationMs:1,minimumDisplayMs:()=>2000});
+ const active=interrupted.play([event],'interrupt');
+ await new Promise(resolve=>setTimeout(resolve,16));
+ interrupted.cancel();
+ assert.equal(await active,false);
+ assert.deepEqual(done,[0,1]);
+}
 
 let frames = [];
 const queue = new BattlePlaybackController({ onFrame: frame => frames.push(frame), durationMs: 1, gapMs: 0 });

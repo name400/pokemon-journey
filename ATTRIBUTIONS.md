@@ -57,4 +57,4 @@ Runtime images currently depend on the remote repositories above. `components/po
 
 ## Journey battle landscapes
 
-The scenery in `public/game/scenery/` was generated for this project using OpenAI image generation and encoded as WebP. These landscapes are original illustrations. Battle effects are drawn procedurally in the browser.
+The landscapes in `public/game/scenery/` are original pixel art drawn by `scripts/draw-arena.mjs` and encoded as lossless WebP by sharp. Battle effects are drawn procedurally in the browser.

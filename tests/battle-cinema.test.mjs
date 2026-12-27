@@ -14,6 +14,8 @@ test('Every classic biome and route resolves to a different local WebP',()=>{
  for(const id of [...ids,'stadium']){
   const path=sceneryUrl(id);
   assert.equal(sceneryUrl(sceneryKey(id)),path);
+  assert.notEqual(path,sceneryUrl(id,true));
+  assert.equal(readFileSync('public'+sceneryUrl(id,true)).toString('ascii',8,12),'WEBP');
   assert.equal(readFileSync('public'+path).toString('ascii',8,12),'WEBP');
  }
  assert.equal(sceneryKey('city'),'metropolis');

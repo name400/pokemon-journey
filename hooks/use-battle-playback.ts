@@ -144,6 +144,7 @@ type PlaybackOptions = {
   onEventCompleted?: (frame: BattlePlaybackFrame) => void;
   onInterrupted?: () => void;
   enabled?: () => boolean; speed?: () => number;
+  minimumDisplayMs?: (event: BattleVisualEvent) => number;
   durationMs?: number | ((event: BattleVisualEvent) => number); gapMs?: number; maxDurationMs?: number | ((events: readonly BattleVisualEvent[]) => number);
 };
 export class BattlePlaybackController {
@@ -193,7 +194,8 @@ export class BattlePlaybackController {
     const budget = Math.max(0, (typeof limit === 'function' ? limit(events) : limit) ?? 2800), deadline = Date.now() + budget;
     const nominal = events.map(event => Math.max(0, typeof this.options.durationMs === 'function' ? this.options.durationMs(event) : this.options.durationMs ?? 700));
     const initialSpeed = Math.max(.25, this.options.speed?.() || 1);
-    const total = nominal.reduce((sum, duration) => sum + duration / initialSpeed, 0) + Math.max(0, events.length - 1) * (this.options.gapMs ?? 16);
+    const minimum = events.map(event => Math.max(0, this.options.minimumDisplayMs?.(event) || 0));
+    const total = nominal.reduce((sum, duration, i) => sum + Math.max(minimum[i],duration / initialSpeed), 0) + Math.max(0, events.length - 1) * (this.options.gapMs ?? 16);
     const scale = total > budget && total > 0 ? budget / total : 1;
     this.emit({ ...idleFrame(), playing: true, sourceKey: key });
     for (let index = 0; index < events.length; index++) {
@@ -207,13 +209,20 @@ export class BattlePlaybackController {
       const frame={ anim: battleAnimationClass(event), eventKey: `${key}:${generation}:${index}`, event, index, playing: true, sourceKey: key, durationMs: duration };
       this.emit(frame);
       if (!await this.wait(duration, generation)) return false;
+      // Retire the effect but keep the last narration and the submission lock.
+      // The next frame must not replay damage, audio, or switch callbacks.
+      const hold = Math.min(minimum[index] - duration, deadline - Date.now());
+      if (hold > 0 && interruption === this.interruptions) {
+        this.emit({ ...idleFrame(), playing: true, sourceKey: key });
+        if (!await this.wait(hold, generation)) return false;
+      }
       if (duration>0 && remaining>=planned && interruption===this.interruptions && !this.options.reducedMotion?.() && this.options.enabled?.()!==false && performance.now()-started>=duration-1) this.options.onEventCompleted?.(frame);
     }
     if (generation !== this.generation) return false;
     this.emit(idleFrame()); return true;
   }
 }
-type HookOptions = { durationMs?: number | ((event: BattleVisualEvent) => number); gapMs?: number; enabled?: boolean; speed?: number; maxDurationMs?: number | ((events: readonly BattleVisualEvent[]) => number); onEventCompleted?:(frame:BattlePlaybackFrame)=>void;onInterrupted?:()=>void };
+type HookOptions = Pick<PlaybackOptions,'durationMs'|'minimumDisplayMs'|'gapMs'|'maxDurationMs'|'onEventCompleted'|'onInterrupted'> & {enabled?: boolean; speed?: number};
 /** A false result means superseded/cancelled/duplicate, so do not apply its delayed response. */
 export function useBattlePlayback(options: HookOptions = {}) {
   const [frame, setFrame] = useState<BattlePlaybackFrame>(idleFrame);
@@ -222,6 +231,7 @@ export function useBattlePlayback(options: HookOptions = {}) {
   if (!controller.current) controller.current = new BattlePlaybackController({
     reducedMotion: () => reducedMotion.current, enabled: () => currentOptions.current.enabled !== false, speed: () => currentOptions.current.speed || 1,
     durationMs: event => { const duration = currentOptions.current.durationMs; return typeof duration === 'function' ? duration(event) : duration ?? 700; },
+    minimumDisplayMs: event => currentOptions.current.minimumDisplayMs?.(event) ?? 0,
     gapMs: options.gapMs, maxDurationMs: events => {const limit=currentOptions.current.maxDurationMs;return typeof limit==='function'?limit(events):limit??2800;}, onFrame: next => { if (mounted.current) setFrame(next); },
     onEventCompleted: frame => {if(mounted.current)currentOptions.current.onEventCompleted?.(frame);},onInterrupted:()=>{if(mounted.current)currentOptions.current.onInterrupted?.();},
   });

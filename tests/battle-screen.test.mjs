@@ -20,13 +20,16 @@ for(const [file,hash] of [['mega-emblem-transparent.png','cdb82556ae375cc7a1f23e
 assert.match(renderToStaticMarkup(React.createElement(BallIcon,{id:'pokeball',reference:true})),/\/game\/v52\/items-poke-ball\.png/);
 assert.doesNotMatch(renderToStaticMarkup(React.createElement(BallIcon,{id:'pokeball'})),/\/game\/v52\//,'Other presentations keep their existing icon');
 assert.doesNotMatch(renderToStaticMarkup(React.createElement(BallIcon,{id:'greatball',reference:true})),/items-poke-ball/,'A different ball must never use the Poké Ball image');
-const a={...makeMon(7,5),boxId:'squirtle',moves:['물대포']},b={...makeMon(4,5),boxId:'charmander',moves:['할퀴기']};
+// At level five a critical Water Gun can end the fight, removing the PP menu.
+// Use a surviving pair for this test of next-turn controls.
+const a={...makeMon(7,30),boxId:'squirtle',moves:['물대포']},b={...makeMon(4,35),boxId:'charmander',moves:['할퀴기']};
 const before=createCombat([a],[b]);
 const adventureEntryHTML=renderToStaticMarkup(React.createElement(BattlePanel,{approvedV52:true,battle:combatView(before),battleKey:'adventure:entry',title:'탐험 등장',busy:false,onCommand(){}}));
 assert.ok(adventureEntryHTML.includes('class="battle-screen"'));
 assert.doesNotMatch(adventureEntryHTML,/class="bs-combatant /,'Adventure combatants wait for their actual entry events');
 const after=playDuel(before,[{type:'move',move:'물대포'},{type:'move',move:'할퀴기'}]);
 const view=combatView(after,1);
+assert.equal(view.ended,false);
 assert.ok(view.events.some(event=>event.kind==='damage'&&event.amount>0));
 assert.ok(view.events.some(event=>event.kind==='move'&&event.move==='물대포'));
 let display=battleDisplay(view,true);
@@ -79,6 +82,8 @@ console.log('Inline RPG battle screen, side-1 facing, pre-impact HP, switch time
 const classicOwned=renderToStaticMarkup(React.createElement(BattlePanel,{classicLayout:true,classicTools:{zRing:true},classicItems:[{key:'native:normaliumz:hero',name:'노말Z',count:1,owner:'꼬부기'}],battle:view,battleKey:'classic:items',title:'도구 표시',busy:false,onCommand(){}}));assert.match(classicOwned,/Z링/);assert.match(classicOwned,/노말Z/);assert.match(classicOwned,/꼬부기 보유/);
 const approvedHP=renderToStaticMarkup(React.createElement(BattlePanel,{approvedV52:true,battle:{...view,events:[],before:undefined,beforeActive:undefined},battleKey:'v52:hp',title:'HP 표시',busy:false,onCommand(){}}));
 assert.match(approvedHP,/data-v52="true"/);
+assert.match(approvedHP,/aria-label="설명 시간"/);
+assert.match(approvedHP,/value="slow">길게/);
 assert.match(approvedHP,/class="bs-hp-inside" aria-hidden="true">\d+\/\d+<\/span>/);
 assert.match(approvedHP,/role="progressbar" aria-label="[^"]+ HP"/);
 const v52Commands=renderToStaticMarkup(React.createElement(BattlePanel,{approvedV52:true,battle:{...view,events:[],before:undefined,beforeActive:undefined},battleKey:'v52:commands',title:'命令',busy:false,onCommand(){},onItem(){},onBall(){},onFlee(){}}));

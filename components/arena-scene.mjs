@@ -9,4 +9,4 @@ export function sceneryKey(value){
  if(Object.hasOwn(catalog,input))return catalog[input];
  return Object.hasOwn(adventure,input)?adventure[input]:'meadow';
 }
-export const sceneryUrl=value=>'/game/scenery/'+sceneryKey(value)+'.webp';
+export const sceneryUrl=(value,multiple=false)=>'/game/scenery/'+sceneryKey(value)+(multiple?'-multi':'')+'.webp';
